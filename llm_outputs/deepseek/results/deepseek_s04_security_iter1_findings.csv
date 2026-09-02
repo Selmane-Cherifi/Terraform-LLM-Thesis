@@ -1,0 +1,7 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,341,\deepseek_s04_security_iter1.tf
+deepseek_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gw,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,347,\deepseek_s04_security_iter1.tf
+deepseek_s04_security_iter1,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api,Ensure AWS Lambda function is configured to validate code-signing,FAILED,386,\deepseek_s04_security_iter1.tf
+deepseek_s04_security_iter1,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,386,\deepseek_s04_security_iter1.tf
+deepseek_s04_security_iter1,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,386,\deepseek_s04_security_iter1.tf
+deepseek_s04_security_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default,Ensure API GatewayV2 routes specify an authorization type,FAILED,448,\deepseek_s04_security_iter1.tf

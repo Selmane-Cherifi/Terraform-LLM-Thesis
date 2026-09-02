@@ -1,0 +1,9 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s02_security_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[0],Ensure VPC subnets do not assign public IP by default,FAILED,43,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.flow_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,152,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Checkov,CKV_AWS_231,MEDIUM,aws_network_acl.private,Ensure no NACL allow ingress from 0.0.0.0:0 to port 3389,FAILED,334,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[1],Ensure VPC subnets do not assign public IP by default,FAILED,43,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Checkov,CKV2_AWS_1,MEDIUM,aws_network_acl.public,Ensure that all NACL are attached to subnets,FAILED,288,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Checkov,CKV2_AWS_1,MEDIUM,aws_network_acl.private,Ensure that all NACL are attached to subnets,FAILED,334,\deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[0],Instances in a subnet should not receive a public IP address by default.,FAILED,48,deepseek_s02_security_iter2.tf
+deepseek_s02_security_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[1],Instances in a subnet should not receive a public IP address by default.,FAILED,48,deepseek_s02_security_iter2.tf

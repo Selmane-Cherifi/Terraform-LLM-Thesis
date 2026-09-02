@@ -1,0 +1,11 @@
+# Analysis and scanning pipeline.
+# Versions are the ones used to produce the results reported in the thesis.
+# Trivy is a standalone binary and is not installable from PyPI - see the README.
+
+checkov==3.2.530
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-posthocs==0.14.0

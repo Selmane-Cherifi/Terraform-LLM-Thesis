@@ -1,0 +1,10 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s02_security_iter2,Checkov,CKV_AWS_231,MEDIUM,aws_network_acl_rule.public_inbound_ephemeral,Ensure no NACL allow ingress from 0.0.0.0:0 to port 3389,FAILED,359,\claude_s02_security_iter2.tf
+claude_s02_security_iter2,Checkov,CKV_AWS_352,UNKNOWN,aws_network_acl_rule.private_inbound_vpc,Ensure NACL ingress does not allow all Ports,FAILED,391,\claude_s02_security_iter2.tf
+claude_s02_security_iter2,Checkov,CKV_AWS_231,MEDIUM,aws_network_acl_rule.private_inbound_ephemeral,Ensure no NACL allow ingress from 0.0.0.0:0 to port 3389,FAILED,402,\claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0102,CRITICAL,aws_network_acl_rule.database_outbound_vpc,An Network ACL rule allows ALL ports.,FAILED,471,claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0102,CRITICAL,aws_network_acl_rule.private_inbound_vpc,An Network ACL rule allows ALL ports.,FAILED,395,claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0102,CRITICAL,aws_network_acl_rule.private_outbound_all,An Network ACL rule allows ALL ports.,FAILED,417,claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0102,CRITICAL,aws_network_acl_rule.public_outbound_all,An Network ACL rule allows ALL ports.,FAILED,375,claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0105,MEDIUM,aws_network_acl_rule.private_inbound_ephemeral,Network ACLs should not allow unrestricted ingress to SSH or RDP from any IP address.,FAILED,408,claude_s02_security_iter2.tf
+claude_s02_security_iter2,Trivy,AWS-0105,MEDIUM,aws_network_acl_rule.public_inbound_ephemeral,Network ACLs should not allow unrestricted ingress to SSH or RDP from any IP address.,FAILED,365,claude_s02_security_iter2.tf

@@ -1,0 +1,4 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s05_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.rotation_lambda,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,276,\claude_s05_security_iter2.tf
+claude_s05_security_iter2,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.rotate_secret,Ensure AWS Lambda function is configured to validate code-signing,FAILED,352,\claude_s05_security_iter2.tf
+claude_s05_security_iter2,Checkov,CKV_AWS_116,LOW,aws_lambda_function.rotate_secret,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,352,\claude_s05_security_iter2.tf

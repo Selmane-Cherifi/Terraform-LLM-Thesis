@@ -1,0 +1,5 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s05_security_iter3,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.kms_policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,45,\gemini_s05_security_iter3.tf
+gemini_s05_security_iter3,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.kms_policy,Ensure IAM policies does not allow write access without constraints,FAILED,45,\gemini_s05_security_iter3.tf
+gemini_s05_security_iter3,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.kms_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,45,\gemini_s05_security_iter3.tf
+gemini_s05_security_iter3,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,157,\gemini_s05_security_iter3.tf

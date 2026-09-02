@@ -1,0 +1,38 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.alb_sg,Ensure every security group and rule has a description,FAILED,237,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.alb_sg,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,237,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb_sg,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,237,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.app_sg,Ensure every security group and rule has a description,FAILED,266,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.app_sg,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,266,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.db_sg,Ensure every security group and rule has a description,FAILED,286,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_341,MEDIUM,aws_launch_template.app,Ensure Launch template should not have a metadata response hop limit greater than 1,FAILED,431,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.postgres,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_226,HIGH,aws_db_instance.postgres,Ensure DB instance gets all minor upgrades automatically,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.postgres,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.postgres,Ensure RDS database has IAM authentication enabled,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_353,MEDIUM,aws_db_instance.postgres,Ensure that RDS instances have performance insights enabled,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,600,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_28,HIGH,aws_lb.alb,Ensure public facing ALB are protected by WAF,FAILED,338,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_64,LOW,aws_kms_key.main,Ensure KMS key Policy is defined,FAILED,185,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,509,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,200,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.alb_logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,200,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.alb_logs,Ensure the S3 bucket has access logging enabled,FAILED,200,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,200,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,73,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,73,\chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0053,HIGH,aws_lb.alb,Load balancer is exposed to the internet.,FAILED,341,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0089,LOW,aws_s3_bucket.alb_logs,S3 Bucket Logging,FAILED,200,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0099,LOW,aws_security_group.app_sg,Missing description for security group.,FAILED,266,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0099,LOW,aws_security_group.db_sg,Missing description for security group.,FAILED,286,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.alb_sg,A security group rule should not allow unrestricted egress to any IP address.,FAILED,262,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.app_sg,A security group rule should not allow unrestricted egress to any IP address.,FAILED,282,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0123,MEDIUM,aws_iam_group.admin,IAM groups should have MFA enforcement activated.,FAILED,584,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0123,MEDIUM,aws_iam_group.billing,IAM groups should have MFA enforcement activated.,FAILED,596,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0123,MEDIUM,aws_iam_group.developer,IAM groups should have MFA enforcement activated.,FAILED,588,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0123,MEDIUM,aws_iam_group.readonly,IAM groups should have MFA enforcement activated.,FAILED,592,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0124,LOW,aws_security_group.alb_sg,Missing description for security group rule.,FAILED,258,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0124,LOW,aws_security_group.app_sg,Missing description for security group rule.,FAILED,278,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0133,LOW,aws_db_instance.postgres,Enable Performance Insights to detect potential problems,FAILED,509,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0176,MEDIUM,aws_db_instance.postgres,RDS IAM Database Authentication Disabled,FAILED,509,chatgpt_s01_security_iter3.tf
+chatgpt_s01_security_iter3,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,73,chatgpt_s01_security_iter3.tf

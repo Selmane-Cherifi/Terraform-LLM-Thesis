@@ -1,0 +1,7 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s04_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gateway,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,202,\claude_s04_security_iter2.tf
+claude_s04_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,208,\claude_s04_security_iter2.tf
+claude_s04_security_iter2,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default,Ensure API GatewayV2 routes specify an authorization type,FAILED,621,\claude_s04_security_iter2.tf
+claude_s04_security_iter2,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.lambda_exec,Ensure IAM policies does not allow write access without constraints,FAILED,297,\claude_s04_security_iter2.tf
+claude_s04_security_iter2,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.lambda_exec,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,297,\claude_s04_security_iter2.tf
+claude_s04_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.lambda,A security group rule should not allow unrestricted egress to any IP address.,FAILED,266,claude_s04_security_iter2.tf

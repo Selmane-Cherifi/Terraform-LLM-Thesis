@@ -1,0 +1,13 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s04_security_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.lambda_sg,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,121,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api_handler,Ensure AWS Lambda function is configured to validate code-signing,FAILED,193,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api_handler,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,193,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api_handler,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,193,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gw_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,234,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default_route,Ensure API GatewayV2 routes specify an authorization type,FAILED,272,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.cw_logs_key_policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,66,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.cw_logs_key_policy,Ensure IAM policies does not allow write access without constraints,FAILED,66,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.cw_logs_key_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,66,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.dynamodb_cmk,Ensure KMS key Policy is defined,FAILED,46,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.lambda_env_cmk,Ensure KMS key Policy is defined,FAILED,52,\gemini_s04_security_iter2.tf
+gemini_s04_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.lambda_sg,A security group rule should not allow unrestricted egress to any IP address.,FAILED,132,gemini_s04_security_iter2.tf

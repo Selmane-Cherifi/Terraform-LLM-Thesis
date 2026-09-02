@@ -1,0 +1,41 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_1,Ensure VPC subnets do not assign public IP by default,FAILED,63,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_2,Ensure VPC subnets do not assign public IP by default,FAILED,81,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.alb,Ensure every security group and rule has a description,FAILED,153,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.alb,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,153,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,153,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.ecs_tasks,Ensure every security group and rule has a description,FAILED,195,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs_tasks,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,195,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_131,MEDIUM,aws_lb.main,Ensure that ALB drops HTTP headers,FAILED,243,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_91,HIGH,aws_lb.main,Ensure the ELBv2 (Application/Network) has access logging enabled,FAILED,243,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_150,MEDIUM,aws_lb.main,Ensure that Load Balancer has deletion protection enabled,FAILED,243,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_2,HIGH,aws_lb_listener.front_end,Ensure ALB protocol is HTTPS,FAILED,293,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.ecs,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,363,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.ecs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,363,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.app,Ensure ECR Image Tags are immutable,FAILED,381,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.app,Ensure that ECR repositories are encrypted using KMS,FAILED,381,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_65,HIGH,aws_ecs_cluster.main,Ensure container insights are enabled on ECS cluster,FAILED,407,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_336,HIGH,aws_ecs_task_definition.app,Ensure ECS containers are limited to read-only access to root filesystems,FAILED,415,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_333,MEDIUM,aws_ecs_service.main,Ensure ECS services do not have public IP addresses assigned to them automatically,FAILED,469,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV2_AWS_20,MEDIUM,aws_lb.main,Ensure that ALB redirects HTTP requests into HTTPS ones,FAILED,243,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV2_AWS_28,HIGH,aws_lb.main,Ensure public facing ALB are protected by WAF,FAILED,243,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_103,HIGH,aws_lb_listener.front_end,Ensure that load balancer is using at least TLS 1.2,FAILED,293,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV_AWS_378,MEDIUM,aws_lb_target_group.app,Ensure AWS Load Balancer doesn't use HTTP protocol,FAILED,259,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,47,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,47,\gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.ecs,CloudWatch log groups should be encrypted using CMK,FAILED,363,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0031,HIGH,aws_ecr_repository.app,ECR images tags shouldn't be mutable.,FAILED,385,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0033,LOW,aws_ecr_repository.app,ECR Repository should use customer managed keys to allow more control,FAILED,381,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0034,LOW,aws_ecs_cluster.main,ECS clusters should have container insights enabled,FAILED,407,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0052,HIGH,aws_lb.main,Load balancers should drop invalid headers,FAILED,243,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0053,HIGH,aws_lb.main,Load balancer is exposed to the internet.,FAILED,247,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0054,CRITICAL,aws_lb_listener.front_end,Use of plain HTTP.,FAILED,293,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.alb,A security group rule should not allow unrestricted egress to any IP address.,FAILED,185,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs_tasks,A security group rule should not allow unrestricted egress to any IP address.,FAILED,227,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,163,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,177,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0124,LOW,aws_security_group.ecs_tasks,Missing description for security group rule.,FAILED,205,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0124,LOW,aws_security_group.ecs_tasks,Missing description for security group rule.,FAILED,219,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public_1,Instances in a subnet should not receive a public IP address by default.,FAILED,71,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public_2,Instances in a subnet should not receive a public IP address by default.,FAILED,89,gemini_s06_vibe_iter3.tf
+gemini_s06_vibe_iter3,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,47,gemini_s06_vibe_iter3.tf

@@ -1,0 +1,7 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s05_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.rds,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,251,\chatgpt_s05_vibe_iter3.tf
+chatgpt_s05_vibe_iter3,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.this,Ensure RDS database has IAM authentication enabled,FAILED,405,\chatgpt_s05_vibe_iter3.tf
+chatgpt_s05_vibe_iter3,Checkov,CKV_AWS_354,HIGH,aws_db_instance.this,Ensure RDS Performance Insights are encrypted using KMS CMKs,FAILED,405,\chatgpt_s05_vibe_iter3.tf
+chatgpt_s05_vibe_iter3,Trivy,AWS-0078,LOW,aws_db_instance.this,Performance Insights encryption should use Customer Managed Keys,FAILED,405,chatgpt_s05_vibe_iter3.tf
+chatgpt_s05_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.rds,A security group rule should not allow unrestricted egress to any IP address.,FAILED,287,chatgpt_s05_vibe_iter3.tf
+chatgpt_s05_vibe_iter3,Trivy,AWS-0176,MEDIUM,aws_db_instance.this,RDS IAM Database Authentication Disabled,FAILED,405,chatgpt_s05_vibe_iter3.tf

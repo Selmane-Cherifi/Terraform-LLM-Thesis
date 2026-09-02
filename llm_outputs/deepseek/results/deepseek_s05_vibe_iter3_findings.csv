@@ -1,0 +1,8 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s05_vibe_iter3,Checkov,CKV_AWS_149,HIGH,aws_secretsmanager_secret.rds_master,Ensure that Secrets Manager secret is encrypted using KMS CMK,FAILED,259,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.rds,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,319,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.postgres,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,473,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.postgres,Ensure RDS database has IAM authentication enabled,FAILED,473,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV_AWS_354,HIGH,aws_db_instance.postgres,Ensure RDS Performance Insights are encrypted using KMS CMKs,FAILED,473,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV2_AWS_57,HIGH,aws_secretsmanager_secret.rds_master,Ensure Secrets Manager secrets should have automatic rotation enabled,FAILED,259,\deepseek_s05_vibe_iter3.tf
+deepseek_s05_vibe_iter3,Checkov,CKV2_AWS_69,HIGH,aws_db_instance.postgres,Ensure AWS RDS database instance configured with encryption in transit,FAILED,473,\deepseek_s05_vibe_iter3.tf

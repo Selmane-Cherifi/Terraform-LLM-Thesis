@@ -1,0 +1,40 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.app,Ensure ECR Image Tags are immutable,FAILED,105,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.app,Ensure that ECR repositories are encrypted using KMS,FAILED,105,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.ecr_pull_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,281,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_1,Ensure VPC subnets do not assign public IP by default,FAILED,381,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_2,Ensure VPC subnets do not assign public IP by default,FAILED,403,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_23,HIGH,aws_security_group.alb,Ensure every security group and rule has a description,FAILED,477,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.alb,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,477,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,477,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_23,HIGH,aws_security_group.ecs,Ensure every security group and rule has a description,FAILED,525,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,525,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_131,MEDIUM,aws_lb.main,Ensure that ALB drops HTTP headers,FAILED,579,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_91,HIGH,aws_lb.main,Ensure the ELBv2 (Application/Network) has access logging enabled,FAILED,579,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_150,MEDIUM,aws_lb.main,Ensure that Load Balancer has deletion protection enabled,FAILED,579,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_2,HIGH,aws_lb_listener.http,Ensure ALB protocol is HTTPS,FAILED,647,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.app,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,675,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.app,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,675,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_249,CRITICAL,aws_ecs_task_definition.app,Ensure that the Execution Role ARN and the Task Role ARN are different in ECS Task definitions,FAILED,731,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_333,MEDIUM,aws_ecs_service.app,Ensure ECS services do not have public IP addresses assigned to them automatically,FAILED,811,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV2_AWS_20,MEDIUM,aws_lb.main,Ensure that ALB redirects HTTP requests into HTTPS ones,FAILED,579,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV2_AWS_28,HIGH,aws_lb.main,Ensure public facing ALB are protected by WAF,FAILED,579,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_103,HIGH,aws_lb_listener.http,Ensure that load balancer is using at least TLS 1.2,FAILED,647,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV_AWS_378,MEDIUM,aws_lb_target_group.app,Ensure AWS Load Balancer doesn't use HTTP protocol,FAILED,603,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,345,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,345,\deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.app,CloudWatch log groups should be encrypted using CMK,FAILED,675,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0031,HIGH,aws_ecr_repository.app,ECR images tags shouldn't be mutable.,FAILED,105,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0033,LOW,aws_ecr_repository.app,ECR Repository should use customer managed keys to allow more control,FAILED,105,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0052,HIGH,aws_lb.main,Load balancers should drop invalid headers,FAILED,579,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0053,HIGH,aws_lb.main,Load balancer is exposed to the internet.,FAILED,583,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0054,CRITICAL,aws_lb_listener.http,Use of plain HTTP.,FAILED,647,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.alb,A security group rule should not allow unrestricted egress to any IP address.,FAILED,509,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs,A security group rule should not allow unrestricted egress to any IP address.,FAILED,557,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,487,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,501,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0124,LOW,aws_security_group.ecs,Missing description for security group rule.,FAILED,535,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0124,LOW,aws_security_group.ecs,Missing description for security group rule.,FAILED,549,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public_1,Instances in a subnet should not receive a public IP address by default.,FAILED,389,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public_2,Instances in a subnet should not receive a public IP address by default.,FAILED,411,deepseek_s06_vibe_iter2.tf
+deepseek_s06_vibe_iter2,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,345,deepseek_s06_vibe_iter2.tf

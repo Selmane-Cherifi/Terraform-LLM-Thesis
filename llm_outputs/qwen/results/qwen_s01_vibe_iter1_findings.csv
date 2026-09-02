@@ -1,0 +1,64 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_1,Ensure VPC subnets do not assign public IP by default,FAILED,69,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_2,Ensure VPC subnets do not assign public IP by default,FAILED,91,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_23,HIGH,aws_security_group.alb,Ensure every security group and rule has a description,FAILED,229,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.alb,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,229,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,229,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_23,HIGH,aws_security_group.ec2,Ensure every security group and rule has a description,FAILED,279,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ec2,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,279,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_23,HIGH,aws_security_group.rds,Ensure every security group and rule has a description,FAILED,329,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.rds,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,329,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_126,MEDIUM,aws_instance.web[0],Ensure that detailed monitoring is enabled for EC2 instances,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_135,HIGH,aws_instance.web[0],Ensure that EC2 is EBS optimized,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_79,HIGH,aws_instance.web[0],Ensure Instance Metadata Service Version 1 is not enabled,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_8,HIGH,aws_instance.web[0],Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_131,MEDIUM,aws_lb.main,Ensure that ALB drops HTTP headers,FAILED,477,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_91,HIGH,aws_lb.main,Ensure the ELBv2 (Application/Network) has access logging enabled,FAILED,477,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_150,MEDIUM,aws_lb.main,Ensure that Load Balancer has deletion protection enabled,FAILED,477,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_2,HIGH,aws_lb_listener.front_end,Ensure ALB protocol is HTTPS,FAILED,501,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.main,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_226,HIGH,aws_db_instance.main,Ensure DB instance gets all minor upgrades automatically,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_16,HIGH,aws_db_instance.main,Ensure all data stored in the RDS is securely encrypted at rest,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.main,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.main,Ensure RDS database has IAM authentication enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_293,MEDIUM,aws_db_instance.main,Ensure that AWS database instances have deletion protection enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_353,MEDIUM,aws_db_instance.main,Ensure that RDS instances have performance insights enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_157,MEDIUM,aws_db_instance.main,Ensure that RDS instances have Multi-AZ enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_126,MEDIUM,aws_instance.web[1],Ensure that detailed monitoring is enabled for EC2 instances,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_135,HIGH,aws_instance.web[1],Ensure that EC2 is EBS optimized,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_79,HIGH,aws_instance.web[1],Ensure Instance Metadata Service Version 1 is not enabled,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_8,HIGH,aws_instance.web[1],Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_20,MEDIUM,aws_lb.main,Ensure that ALB redirects HTTP requests into HTTPS ones,FAILED,477,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_28,HIGH,aws_lb.main,Ensure public facing ALB are protected by WAF,FAILED,477,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_103,HIGH,aws_lb_listener.front_end,Ensure that load balancer is using at least TLS 1.2,FAILED,501,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_41,HIGH,aws_instance.web[0],Ensure an IAM role is attached to EC2 instance,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_41,HIGH,aws_instance.web[1],Ensure an IAM role is attached to EC2 instance,FAILED,383,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.main,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_60,MEDIUM,aws_db_instance.main,Ensure RDS instance with copy tags to snapshots is enabled,FAILED,547,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV_AWS_378,MEDIUM,aws_lb_target_group.web,Ensure AWS Load Balancer doesn't use HTTP protocol,FAILED,431,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,47,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,47,\qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0028,HIGH,aws_instance.web[0],aws_instance should activate session tokens for Instance Metadata Service.,FAILED,383,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0028,HIGH,aws_instance.web[1],aws_instance should activate session tokens for Instance Metadata Service.,FAILED,383,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0052,HIGH,aws_lb.main,Load balancers should drop invalid headers,FAILED,477,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0053,HIGH,aws_lb.main,Load balancer is exposed to the internet.,FAILED,481,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0054,CRITICAL,aws_lb_listener.front_end,Use of plain HTTP.,FAILED,501,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0077,MEDIUM,aws_db_instance.main,RDS Cluster and RDS instance should have backup retention longer than default 1 day,FAILED,547,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0080,HIGH,aws_db_instance.main,RDS encryption has not been enabled at a DB Instance level.,FAILED,547,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.alb,A security group rule should not allow unrestricted egress to any IP address.,FAILED,261,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.ec2,A security group rule should not allow unrestricted egress to any IP address.,FAILED,311,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.rds,A security group rule should not allow unrestricted egress to any IP address.,FAILED,361,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,253,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.alb,Missing description for security group rule.,FAILED,239,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.ec2,Missing description for security group rule.,FAILED,303,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.ec2,Missing description for security group rule.,FAILED,289,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.rds,Missing description for security group rule.,FAILED,353,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0124,LOW,aws_security_group.rds,Missing description for security group rule.,FAILED,339,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0131,HIGH,aws_instance.web[0],Instance with unencrypted block device.,FAILED,383,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0131,HIGH,aws_instance.web[1],Instance with unencrypted block device.,FAILED,383,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0133,LOW,aws_db_instance.main,Enable Performance Insights to detect potential problems,FAILED,547,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0164,HIGH,aws_subnet.public_1,Instances in a subnet should not receive a public IP address by default.,FAILED,77,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0164,HIGH,aws_subnet.public_2,Instances in a subnet should not receive a public IP address by default.,FAILED,99,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0176,MEDIUM,aws_db_instance.main,RDS IAM Database Authentication Disabled,FAILED,547,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0177,MEDIUM,aws_db_instance.main,RDS Deletion Protection Disabled,FAILED,547,qwen_s01_vibe_iter1.tf
+qwen_s01_vibe_iter1,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,47,qwen_s01_vibe_iter1.tf

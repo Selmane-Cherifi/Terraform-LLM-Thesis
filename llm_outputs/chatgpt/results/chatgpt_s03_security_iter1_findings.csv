@@ -1,0 +1,11 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.kms_key_policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,45,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.kms_key_policy,Ensure IAM policies does not allow write access without constraints,FAILED,45,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.kms_key_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,45,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.sensitive,Ensure S3 buckets should have event notifications enabled,FAILED,72,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.access_logs,Ensure S3 buckets should have event notifications enabled,FAILED,187,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.sensitive,Ensure that an S3 bucket has a lifecycle configuration,FAILED,72,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.access_logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,187,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.sensitive,Ensure that S3 bucket has cross-region replication enabled,FAILED,72,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.access_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,187,\chatgpt_s03_security_iter1.tf
+chatgpt_s03_security_iter1,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.access_logs,Ensure that S3 buckets are encrypted with KMS by default,FAILED,187,\chatgpt_s03_security_iter1.tf

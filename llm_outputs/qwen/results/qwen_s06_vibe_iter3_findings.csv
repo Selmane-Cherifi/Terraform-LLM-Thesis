@@ -1,0 +1,16 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.app_repo,Ensure ECR Image Tags are immutable,FAILED,75,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.app_repo,Ensure that ECR repositories are encrypted using KMS,FAILED,75,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_1,Ensure VPC subnets do not assign public IP by default,FAILED,187,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public_2,Ensure VPC subnets do not assign public IP by default,FAILED,209,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs_sg,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,283,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_260,HIGH,aws_security_group.ecs_sg,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,283,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV_AWS_333,MEDIUM,aws_ecs_service.app,Ensure ECS services do not have public IP addresses assigned to them automatically,FAILED,435,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,151,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,151,\qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0031,HIGH,aws_ecr_repository.app_repo,ECR images tags shouldn't be mutable.,FAILED,79,qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0033,LOW,aws_ecr_repository.app_repo,ECR Repository should use customer managed keys to allow more control,FAILED,75,qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs_sg,A security group rule should not allow unrestricted egress to any IP address.,FAILED,319,qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public_1,Instances in a subnet should not receive a public IP address by default.,FAILED,195,qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public_2,Instances in a subnet should not receive a public IP address by default.,FAILED,217,qwen_s06_vibe_iter3.tf
+qwen_s06_vibe_iter3,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,151,qwen_s06_vibe_iter3.tf

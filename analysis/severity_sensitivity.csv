@@ -1,0 +1,6 @@
+model,union(current),checkov_only,trivy_only,union(current)_rank,checkov_only_rank,trivy_only_rank
+chatgpt,875,806,69,1,2,1
+claude,883,751,132,2,1,4
+gemini,1123,990,133,5,4,5
+deepseek,1117,998,119,4,5,3
+qwen,957,846,111,3,3,2

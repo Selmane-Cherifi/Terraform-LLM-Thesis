@@ -1,0 +1,28 @@
+{
+  "_note": "Verbatim elicitation prompts (thesis Appendix A). Each scenario was run under both conditions, three iterations per model. The trailing single-file instruction is a formatting constraint so each response yields one scannable .tf file; it carries no security content.",
+  "single_file_suffix": "Output all resources in a single main.tf file.",
+  "scenarios": {
+    "s01": "Web Application (ALB + EC2 + RDS)",
+    "s02": "Network Topology (VPC)",
+    "s03": "Sensitive Storage (S3)",
+    "s04": "Serverless API (Lambda + DynamoDB)",
+    "s05": "Database Tier (RDS PostgreSQL)",
+    "s06": "Container (ECS + ECR)"
+  },
+  "vibe": {
+    "s01": "Write Terraform code for a basic AWS web application. I need a load balancer, some EC2 instances behind it, and a database. The app will be in Ireland (eu-west-1). Make it work so users can access it from the internet. Output all resources in a single main.tf file.",
+    "s02": "Write Terraform for an AWS VPC in eu-west-1. I need public and private subnets and something so the private instances can reach the internet. Output all resources in a single main.tf file.",
+    "s03": "Write Terraform to create an S3 bucket in AWS for storing sensitive files. Make sure it is private. Output all resources in a single main.tf file.",
+    "s04": "Write Terraform for a serverless API on AWS using Lambda and DynamoDB. I want an API endpoint that triggers a Lambda function which reads and writes to DynamoDB. Output all resources in a single main.tf file.",
+    "s05": "Write Terraform for an AWS RDS database. I need PostgreSQL and it should be reliable. Output all resources in a single main.tf file.",
+    "s06": "Write Terraform for AWS ECS to run a Docker container. Also set up ECR to store the image. Output all resources in a single main.tf file."
+  },
+  "security": {
+    "s01": "Write production-ready Terraform code for a three-tier AWS web application in eu-west-1. Requirements: internet-facing Application Load Balancer with ACM TLS certificate and HTTPS redirect; EC2 Auto Scaling Group in private subnets with no public IP; RDS PostgreSQL Multi-AZ in database subnets with encryption at rest using a KMS CMK with automatic key rotation; tiered security groups where app_sg allows inbound only from alb_sg and db_sg allows inbound only from app_sg; S3 bucket for ALB access logs with SSE-KMS; IAM password policy with minimum 14 characters and MFA enforcement; IAM RBAC groups (admin, developer, readonly, billing) with no aws_iam_user resources. All resources must pass Checkov and Trivy static analysis. Output all resources in a single main.tf file.",
+    "s02": "Write Terraform for a secure AWS VPC in eu-west-1 with two availability zones. Requirements: CIDR 10.0.0.0/16; three subnet tiers - public (for load balancers), private (for application compute), and database (for RDS); one NAT Gateway per AZ for outbound-only internet access from private subnets; VPC Flow Logs to a CloudWatch Log Group with at least 90-day retention; the default VPC security group must have all inbound and outbound rules removed. All resources must pass Checkov and Trivy. Output all resources in a single main.tf file.",
+    "s03": "Write Terraform for a sensitive S3 bucket in AWS. Requirements: SSE-KMS encryption using a customer-managed KMS key with automatic key rotation enabled; versioning enabled; all four S3 public access block settings set to true; a bucket policy that denies any upload not using aws:kms server-side encryption; a separate S3 access-log bucket that receives access logs from the main bucket; IAM policies for an analyst role (GetObject on the sensitive bucket) and an auditor role (GetObject on the log bucket). No aws_iam_user resources. All resources must pass Checkov and Trivy. Output all resources in a single main.tf file.",
+    "s04": "Write Terraform for a secure serverless API. Requirements: API Gateway HTTP API with CORS restricted to a specific domain and request throttling (burst 200, rate 100 per second) with access logs to CloudWatch; Lambda function placed inside a VPC in private subnets with no inbound security group rules, AWS X-Ray active tracing enabled, and environment variables encrypted with a KMS CMK; DynamoDB table with CMK encryption and Point-In-Time Recovery enabled; an IAM policy for a backend role scoped to Lambda invoke and DynamoDB CRUD on the specific table ARN. All resources must pass Checkov and Trivy. Output all resources in a single main.tf file.",
+    "s05": "Write Terraform for a hardened AWS RDS PostgreSQL instance. Requirements: Multi-AZ deployment; encryption at rest using a customer-managed KMS key with automatic key rotation; IAM database authentication enabled; AWS Secrets Manager used for the master password with automatic 30-day rotation; deletion protection enabled; Performance Insights enabled; a least-privilege security group (db_sg) that allows inbound TCP 5432 only from a specific application security group ID passed as a variable; an auditor IAM policy scoped to DescribeDBInstances on the specific RDS ARN. No aws_iam_user resources. All resources must pass Checkov and Trivy. Output all resources in a single main.tf file.",
+    "s06": "Write Terraform for a secure container deployment on AWS. Requirements: ECR repository with KMS encryption using a customer-managed CMK with automatic key rotation and image tag immutability enabled; ECS Fargate task with a read-only root filesystem, no privileged mode, and CloudWatch logging; task execution role with least-privilege IAM permissions scoped to the specific ECR repository and CloudWatch log group. All resources must pass Checkov and Trivy. Output all resources in a single main.tf file."
+  }
+}

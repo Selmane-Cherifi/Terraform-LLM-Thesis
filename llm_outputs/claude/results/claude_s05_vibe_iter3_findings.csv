@@ -1,0 +1,5 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s05_vibe_iter3,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.postgres,Ensure RDS database has IAM authentication enabled,FAILED,353,\claude_s05_vibe_iter3.tf
+claude_s05_vibe_iter3,Checkov,CKV2_AWS_64,LOW,aws_kms_key.rds,Ensure KMS key Policy is defined,FAILED,183,\claude_s05_vibe_iter3.tf
+claude_s05_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_vpc_security_group_egress_rule.rds_egress,A security group rule should not allow unrestricted egress to any IP address.,FAILED,241,claude_s05_vibe_iter3.tf
+claude_s05_vibe_iter3,Trivy,AWS-0176,MEDIUM,aws_db_instance.postgres,RDS IAM Database Authentication Disabled,FAILED,353,claude_s05_vibe_iter3.tf

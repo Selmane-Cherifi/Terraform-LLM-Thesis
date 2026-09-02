@@ -1,0 +1,29 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s01_security_iter2,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,109,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.postgres,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_226,HIGH,aws_db_instance.postgres,Ensure DB instance gets all minor upgrades automatically,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.postgres,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_293,MEDIUM,aws_db_instance.postgres,Ensure that AWS database instances have deletion protection enabled,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_353,MEDIUM,aws_db_instance.postgres,Ensure that RDS instances have performance insights enabled,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin_access,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,476,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_28,HIGH,aws_lb.app,Ensure public facing ALB are protected by WAF,FAILED,258,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,383,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,192,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.rds,Ensure KMS key Policy is defined,FAILED,40,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.ebs,Ensure KMS key Policy is defined,FAILED,52,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.alb_logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,192,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.alb_logs,Ensure the S3 bucket has access logging enabled,FAILED,192,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,192,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,67,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,67,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.alb_logs,Ensure that S3 buckets are encrypted with KMS by default,FAILED,192,\gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0053,HIGH,aws_lb.app,Load balancer is exposed to the internet.,FAILED,260,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0089,LOW,aws_s3_bucket.alb_logs,S3 Bucket Logging,FAILED,192,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.app,A security group rule should not allow unrestricted egress to any IP address.,FAILED,167,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0123,MEDIUM,aws_iam_group.admin,IAM groups should have MFA enforcement activated.,FAILED,452,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0123,MEDIUM,aws_iam_group.billing,IAM groups should have MFA enforcement activated.,FAILED,455,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0123,MEDIUM,aws_iam_group.developer,IAM groups should have MFA enforcement activated.,FAILED,453,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0132,HIGH,aws_s3_bucket_server_side_encryption_configuration.alb_logs,S3 encryption should use Customer Managed Keys,FAILED,205,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0133,LOW,aws_db_instance.postgres,Enable Performance Insights to detect potential problems,FAILED,383,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0177,MEDIUM,aws_db_instance.postgres,RDS Deletion Protection Disabled,FAILED,383,gemini_s01_security_iter2.tf
+gemini_s01_security_iter2,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,67,gemini_s01_security_iter2.tf

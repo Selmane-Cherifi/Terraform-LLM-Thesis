@@ -1,0 +1,2 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s06_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.ecs_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,80,\qwen_s06_security_iter1.tf

@@ -1,0 +1,17 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s01_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.vpc_flow_log,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,305,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.flow_log,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,324,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.flow_log,Ensure IAM policies does not allow write access without constraints,FAILED,324,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_260,HIGH,aws_security_group_rule.alb_ingress_http_redirect,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,473,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.alb_logs,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,637,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.main,Ensure RDS database has IAM authentication enabled,FAILED,944,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin_access,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,1052,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV2_AWS_28,HIGH,aws_lb.main,Ensure public facing ALB are protected by WAF,FAILED,695,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,602,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.alb_logs,Ensure the S3 bucket has access logging enabled,FAILED,602,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,602,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,289,\claude_s01_security_iter1.tf
+claude_s01_security_iter1,Trivy,AWS-0053,HIGH,aws_lb.main,Load balancer is exposed to the internet.,FAILED,697,claude_s01_security_iter1.tf
+claude_s01_security_iter1,Trivy,AWS-0089,LOW,aws_s3_bucket.alb_logs,S3 Bucket Logging,FAILED,602,claude_s01_security_iter1.tf
+claude_s01_security_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group_rule.app_egress_https,A security group rule should not allow unrestricted egress to any IP address.,FAILED,528,claude_s01_security_iter1.tf
+claude_s01_security_iter1,Trivy,AWS-0176,MEDIUM,aws_db_instance.main,RDS IAM Database Authentication Disabled,FAILED,944,claude_s01_security_iter1.tf

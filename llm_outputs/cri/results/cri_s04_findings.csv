@@ -1,0 +1,5 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+scenario_04_serverless_api,Checkov,CKV_TF_1,MEDIUM,lambda_sg,Ensure Terraform module sources use a commit hash,FAILED,92,\main.tf
+scenario_04_serverless_api,Checkov,CKV_TF_1,MEDIUM,dynamodb,Ensure Terraform module sources use a commit hash,FAILED,109,\main.tf
+scenario_04_serverless_api,Checkov,CKV_TF_1,MEDIUM,lambda_function,Ensure Terraform module sources use a commit hash,FAILED,134,\main.tf
+scenario_04_serverless_api,Checkov,CKV_TF_1,MEDIUM,api_gateway,Ensure Terraform module sources use a commit hash,FAILED,174,\main.tf

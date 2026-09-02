@@ -1,0 +1,9 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,vpc[0],Ensure Terraform module sources use a commit hash,FAILED,173,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,log_bucket,Ensure Terraform module sources use a commit hash,FAILED,222,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,app_sg,Ensure Terraform module sources use a commit hash,FAILED,263,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,db_sg,Ensure Terraform module sources use a commit hash,FAILED,292,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,acm,Ensure Terraform module sources use a commit hash,FAILED,317,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,alb,Ensure Terraform module sources use a commit hash,FAILED,333,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,app_asg,Ensure Terraform module sources use a commit hash,FAILED,429,\main.tf
+scenario_01_web_application,Checkov,CKV_TF_1,MEDIUM,db,Ensure Terraform module sources use a commit hash,FAILED,492,\main.tf

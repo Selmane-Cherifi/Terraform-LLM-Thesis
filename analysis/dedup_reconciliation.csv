@@ -1,0 +1,2 @@
+raw_rows,dedup_rows,cross_tool_duplicates,duplicate_pct,checkov_rows,trivy_rows
+2912,2333,579,19.9,1966,946

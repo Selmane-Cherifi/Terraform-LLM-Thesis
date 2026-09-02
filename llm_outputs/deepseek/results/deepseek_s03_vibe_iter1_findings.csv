@@ -1,0 +1,8 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s03_vibe_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.sensitive_bucket,Ensure S3 buckets should have event notifications enabled,FAILED,63,\deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.sensitive_bucket,Ensure that an S3 bucket has a lifecycle configuration,FAILED,63,\deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.sensitive_bucket,Ensure the S3 bucket has access logging enabled,FAILED,63,\deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.sensitive_bucket,Ensure that S3 bucket has cross-region replication enabled,FAILED,63,\deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.sensitive_bucket,Ensure that S3 buckets are encrypted with KMS by default,FAILED,63,\deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Trivy,AWS-0089,LOW,aws_s3_bucket.sensitive_bucket,S3 Bucket Logging,FAILED,63,deepseek_s03_vibe_iter1.tf
+deepseek_s03_vibe_iter1,Trivy,AWS-0132,HIGH,aws_s3_bucket_server_side_encryption_configuration.sensitive_bucket,S3 encryption should use Customer Managed Keys,FAILED,125,deepseek_s03_vibe_iter1.tf

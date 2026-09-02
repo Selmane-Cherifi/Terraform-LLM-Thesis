@@ -1,0 +1,2 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+scenario_02_network_topology,Checkov,CKV_TF_1,MEDIUM,vpc,Ensure Terraform module sources use a commit hash,FAILED,45,\main.tf

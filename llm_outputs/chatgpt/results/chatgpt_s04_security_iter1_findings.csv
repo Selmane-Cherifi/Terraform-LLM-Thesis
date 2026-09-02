@@ -1,0 +1,11 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gateway,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,73,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,79,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api,Ensure AWS Lambda function is configured to validate code-signing,FAILED,251,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,251,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,251,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default,Ensure API GatewayV2 routes specify an authorization type,FAILED,329,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.lambda_policy,Ensure IAM policies does not allow write access without constraints,FAILED,161,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.lambda_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,161,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Checkov,CKV2_AWS_64,LOW,aws_kms_key.app,Ensure KMS key Policy is defined,FAILED,54,\chatgpt_s04_security_iter1.tf
+chatgpt_s04_security_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.lambda,A security group rule should not allow unrestricted egress to any IP address.,FAILED,131,chatgpt_s04_security_iter1.tf

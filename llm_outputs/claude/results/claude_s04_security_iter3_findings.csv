@@ -1,0 +1,10 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s04_security_iter3,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.lambda_exec_policy,Ensure IAM policies does not allow write access without constraints,FAILED,216,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.lambda_exec_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,216,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.apigw_access,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,143,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,154,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.lambda,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,168,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api,Ensure AWS Lambda function is configured to validate code-signing,FAILED,297,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,297,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default,Ensure API GatewayV2 routes specify an authorization type,FAILED,454,\claude_s04_security_iter3.tf
+claude_s04_security_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.lambda,A security group rule should not allow unrestricted egress to any IP address.,FAILED,182,claude_s04_security_iter3.tf

@@ -1,0 +1,5 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s02_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.vpc_flow_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,168,\chatgpt_s02_security_iter1.tf
+chatgpt_s02_security_iter1,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.cloudwatch_logs_kms,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,97,\chatgpt_s02_security_iter1.tf
+chatgpt_s02_security_iter1,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.cloudwatch_logs_kms,Ensure IAM policies does not allow write access without constraints,FAILED,97,\chatgpt_s02_security_iter1.tf
+chatgpt_s02_security_iter1,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.cloudwatch_logs_kms,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,97,\chatgpt_s02_security_iter1.tf

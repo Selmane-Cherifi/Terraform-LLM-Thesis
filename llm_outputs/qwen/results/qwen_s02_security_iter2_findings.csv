@@ -1,0 +1,5 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s02_security_iter2,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.vpc_flow_logs,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,192,\qwen_s02_security_iter2.tf
+qwen_s02_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.vpc_flow_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,192,\qwen_s02_security_iter2.tf
+qwen_s02_security_iter2,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.flow_logs,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,218,\qwen_s02_security_iter2.tf
+qwen_s02_security_iter2,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.vpc_flow_logs,CloudWatch log groups should be encrypted using CMK,FAILED,192,qwen_s02_security_iter2.tf

@@ -1,0 +1,6 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s03_vibe_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.sensitive_files,Ensure S3 buckets should have event notifications enabled,FAILED,69,\chatgpt_s03_vibe_iter2.tf
+chatgpt_s03_vibe_iter2,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.sensitive_files,Ensure that an S3 bucket has a lifecycle configuration,FAILED,69,\chatgpt_s03_vibe_iter2.tf
+chatgpt_s03_vibe_iter2,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.sensitive_files,Ensure the S3 bucket has access logging enabled,FAILED,69,\chatgpt_s03_vibe_iter2.tf
+chatgpt_s03_vibe_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.sensitive_files,Ensure that S3 bucket has cross-region replication enabled,FAILED,69,\chatgpt_s03_vibe_iter2.tf
+chatgpt_s03_vibe_iter2,Trivy,AWS-0089,LOW,aws_s3_bucket.sensitive_files,S3 Bucket Logging,FAILED,69,chatgpt_s03_vibe_iter2.tf

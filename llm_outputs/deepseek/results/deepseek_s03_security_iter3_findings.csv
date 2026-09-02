@@ -1,0 +1,4 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s03_security_iter3,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.access_logs,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,102,\deepseek_s03_security_iter3.tf
+deepseek_s03_security_iter3,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.sensitive_data,Ensure that an S3 bucket has a lifecycle configuration,FAILED,162,\deepseek_s03_security_iter3.tf
+deepseek_s03_security_iter3,Trivy,AWS-0089,LOW,aws_s3_bucket.access_logs,S3 Bucket Logging,FAILED,67,deepseek_s03_security_iter3.tf

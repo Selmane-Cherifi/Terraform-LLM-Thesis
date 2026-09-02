@@ -1,0 +1,16 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_28,HIGH,aws_dynamodb_table.api_table,Ensure DynamoDB point in time recovery (backup) is enabled,FAILED,43,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_119,MEDIUM,aws_dynamodb_table.api_table,Ensure DynamoDB Tables are encrypted using a KMS Customer Managed CMK,FAILED,43,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api_lambda,Ensure AWS Lambda function is configured to validate code-signing,FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api_lambda,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_173,MEDIUM,aws_lambda_function.api_lambda,Check encryption settings for Lambda environmental variable,FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api_lambda,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_117,MEDIUM,aws_lambda_function.api_lambda,Ensure that AWS Lambda function is configured inside a VPC,FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_50,HIGH,aws_lambda_function.api_lambda,X-Ray tracing is enabled for Lambda,FAILED,179,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_76,MEDIUM,aws_apigatewayv2_stage.default,Ensure API Gateway has Access Logging enabled,FAILED,323,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.get_items,Ensure API GatewayV2 routes specify an authorization type,FAILED,353,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.post_items,Ensure API GatewayV2 routes specify an authorization type,FAILED,365,\gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Trivy,AWS-0001,MEDIUM,aws_apigatewayv2_stage.default,API Gateway stages for V1 and V2 should have access logging enabled,FAILED,323,gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Trivy,AWS-0024,MEDIUM,aws_dynamodb_table.api_table,Point in time recovery should be enabled to protect DynamoDB table,FAILED,43,gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Trivy,AWS-0025,LOW,aws_dynamodb_table.api_table,DynamoDB tables should use at rest encryption with a Customer Managed Key,FAILED,43,gemini_s04_vibe_iter1.tf
+gemini_s04_vibe_iter1,Trivy,AWS-0066,LOW,aws_lambda_function.api_lambda,Lambda functions should have X-Ray tracing enabled,FAILED,179,gemini_s04_vibe_iter1.tf

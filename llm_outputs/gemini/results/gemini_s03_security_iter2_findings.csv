@@ -1,0 +1,11 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s03_security_iter2,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.kms_policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,29,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.kms_policy,Ensure IAM policies does not allow write access without constraints,FAILED,29,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.kms_policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,29,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.log_bucket_lifecycle,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,76,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.log_bucket,Ensure S3 buckets should have event notifications enabled,FAILED,47,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.main_bucket,Ensure S3 buckets should have event notifications enabled,FAILED,133,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.main_bucket,Ensure that an S3 bucket has a lifecycle configuration,FAILED,133,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.log_bucket,Ensure that S3 bucket has cross-region replication enabled,FAILED,47,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.main_bucket,Ensure that S3 bucket has cross-region replication enabled,FAILED,133,\gemini_s03_security_iter2.tf
+gemini_s03_security_iter2,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.log_bucket,Ensure that S3 buckets are encrypted with KMS by default,FAILED,47,\gemini_s03_security_iter2.tf

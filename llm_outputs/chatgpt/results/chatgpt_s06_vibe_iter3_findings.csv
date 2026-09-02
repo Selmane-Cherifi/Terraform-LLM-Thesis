@@ -1,0 +1,16 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.app,Ensure ECR Image Tags are immutable,FAILED,173,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.app,Ensure that ECR repositories are encrypted using KMS,FAILED,173,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.app,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,241,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.app,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,241,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_65,HIGH,aws_ecs_cluster.app,Ensure container insights are enabled on ECS cluster,FAILED,319,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_23,HIGH,aws_security_group.ecs_service,Ensure every security group and rule has a description,FAILED,335,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs_service,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,335,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_260,HIGH,aws_security_group.ecs_service,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,335,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Checkov,CKV_AWS_333,MEDIUM,aws_ecs_service.app,Ensure ECS services do not have public IP addresses assigned to them automatically,FAILED,467,\chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.app,CloudWatch log groups should be encrypted using CMK,FAILED,241,chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0031,HIGH,aws_ecr_repository.app,ECR images tags shouldn't be mutable.,FAILED,177,chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0033,LOW,aws_ecr_repository.app,ECR Repository should use customer managed keys to allow more control,FAILED,173,chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0034,LOW,aws_ecs_cluster.app,ECS clusters should have container insights enabled,FAILED,319,chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs_service,A security group rule should not allow unrestricted egress to any IP address.,FAILED,369,chatgpt_s06_vibe_iter3.tf
+chatgpt_s06_vibe_iter3,Trivy,AWS-0124,LOW,aws_security_group.ecs_service,Missing description for security group rule.,FAILED,361,chatgpt_s06_vibe_iter3.tf

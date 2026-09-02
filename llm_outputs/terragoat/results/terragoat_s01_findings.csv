@@ -1,0 +1,231 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+aws,Checkov,CKV_AWS_133,UNKNOWN,aws_db_instance.default,Ensure that RDS instances has backup policy,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.default,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_226,HIGH,aws_db_instance.default,Ensure DB instance gets all minor upgrades automatically,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_16,HIGH,aws_db_instance.default,Ensure all data stored in the RDS is securely encrypted at rest,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.default,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.default,Ensure RDS database has IAM authentication enabled,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_293,MEDIUM,aws_db_instance.default,Ensure that AWS database instances have deletion protection enabled,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_157,MEDIUM,aws_db_instance.default,Ensure that RDS instances have Multi-AZ enabled,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_17,HIGH,aws_db_instance.default,Ensure all data stored in RDS is not publicly accessible,FAILED,1,\db-app.tf
+aws,Checkov,CKV_AWS_23,HIGH,aws_security_group.default,Ensure every security group and rule has a description,FAILED,116,\db-app.tf
+aws,Checkov,CKV_AWS_23,HIGH,aws_security_group_rule.ingress,Ensure every security group and rule has a description,FAILED,135,\db-app.tf
+aws,Checkov,CKV_AWS_23,HIGH,aws_security_group_rule.egress,Ensure every security group and rule has a description,FAILED,144,\db-app.tf
+aws,Checkov,CKV_AWS_382,MEDIUM,aws_security_group_rule.egress,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,144,\db-app.tf
+aws,Checkov,CKV_AWS_287,UNKNOWN,aws_iam_role_policy.ec2policy,Ensure IAM policies does not allow credentials exposure,FAILED,205,\db-app.tf
+aws,Checkov,CKV_AWS_288,UNKNOWN,aws_iam_role_policy.ec2policy,Ensure IAM policies does not allow data exfiltration,FAILED,205,\db-app.tf
+aws,Checkov,CKV_AWS_289,UNKNOWN,aws_iam_role_policy.ec2policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,205,\db-app.tf
+aws,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.ec2policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,205,\db-app.tf
+aws,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.ec2policy,Ensure IAM policies does not allow write access without constraints,FAILED,205,\db-app.tf
+aws,Checkov,CKV_AWS_126,MEDIUM,aws_instance.db_app,Ensure that detailed monitoring is enabled for EC2 instances,FAILED,242,\db-app.tf
+aws,Checkov,CKV_AWS_135,HIGH,aws_instance.db_app,Ensure that EC2 is EBS optimized,FAILED,242,\db-app.tf
+aws,Checkov,CKV_AWS_79,HIGH,aws_instance.db_app,Ensure Instance Metadata Service Version 1 is not enabled,FAILED,242,\db-app.tf
+aws,Checkov,CKV_AWS_8,HIGH,aws_instance.db_app,Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted,FAILED,242,\db-app.tf
+aws,Checkov,CKV_AWS_46,UNKNOWN,aws_instance.web_host,Ensure no hard-coded secrets exist in EC2 user data,FAILED,1,\ec2.tf
+aws,Checkov,CKV_AWS_126,MEDIUM,aws_instance.web_host,Ensure that detailed monitoring is enabled for EC2 instances,FAILED,1,\ec2.tf
+aws,Checkov,CKV_AWS_135,HIGH,aws_instance.web_host,Ensure that EC2 is EBS optimized,FAILED,1,\ec2.tf
+aws,Checkov,CKV_AWS_79,HIGH,aws_instance.web_host,Ensure Instance Metadata Service Version 1 is not enabled,FAILED,1,\ec2.tf
+aws,Checkov,CKV_AWS_8,HIGH,aws_instance.web_host,Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted,FAILED,1,\ec2.tf
+aws,Checkov,CKV_AWS_3,UNKNOWN,aws_ebs_volume.web_host_storage,Ensure all data stored in the EBS is securely encrypted,FAILED,34,\ec2.tf
+aws,Checkov,CKV_AWS_189,UNKNOWN,aws_ebs_volume.web_host_storage,Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK),FAILED,34,\ec2.tf
+aws,Checkov,CKV_AWS_23,HIGH,aws_security_group.web-node,Ensure every security group and rule has a description,FAILED,77,\ec2.tf
+aws,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.web-node,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,77,\ec2.tf
+aws,Checkov,CKV_AWS_24,HIGH,aws_security_group.web-node,Ensure no security groups allow ingress from 0.0.0.0:0 to port 22,FAILED,77,\ec2.tf
+aws,Checkov,CKV_AWS_260,HIGH,aws_security_group.web-node,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,77,\ec2.tf
+aws,Checkov,CKV_AWS_130,HIGH,aws_subnet.web_subnet,Ensure VPC subnets do not assign public IP by default,FAILED,135,\ec2.tf
+aws,Checkov,CKV_AWS_130,HIGH,aws_subnet.web_subnet2,Ensure VPC subnets do not assign public IP by default,FAILED,155,\ec2.tf
+aws,Checkov,CKV_AWS_163,UNKNOWN,aws_ecr_repository.repository,Ensure ECR image scanning on push is enabled,FAILED,1,\ecr.tf
+aws,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.repository,Ensure ECR Image Tags are immutable,FAILED,1,\ecr.tf
+aws,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.repository,Ensure that ECR repositories are encrypted using KMS,FAILED,1,\ecr.tf
+aws,Checkov,CKV_AWS_130,HIGH,aws_subnet.eks_subnet1,Ensure VPC subnets do not assign public IP by default,FAILED,61,\eks.tf
+aws,Checkov,CKV_AWS_130,HIGH,aws_subnet.eks_subnet2,Ensure VPC subnets do not assign public IP by default,FAILED,89,\eks.tf
+aws,Checkov,CKV_AWS_37,UNKNOWN,aws_eks_cluster.eks_cluster,Ensure Amazon EKS control plane logging is enabled for all log types,FAILED,117,\eks.tf
+aws,Checkov,CKV_AWS_39,UNKNOWN,aws_eks_cluster.eks_cluster,Ensure Amazon EKS public endpoint disabled,FAILED,117,\eks.tf
+aws,Checkov,CKV_AWS_38,UNKNOWN,aws_eks_cluster.eks_cluster,Ensure Amazon EKS public endpoint not accessible to 0.0.0.0/0,FAILED,117,\eks.tf
+aws,Checkov,CKV_AWS_58,UNKNOWN,aws_eks_cluster.eks_cluster,Ensure EKS Cluster has Secrets Encryption Enabled,FAILED,117,\eks.tf
+aws,Checkov,CKV_AWS_92,UNKNOWN,aws_elb.weblb,Ensure the ELB has access logging enabled,FAILED,2,\elb.tf
+aws,Checkov,CKV_AWS_127,UNKNOWN,aws_elb.weblb,Ensure that Elastic Load Balancer(s) uses SSL certificates provided by AWS Certificate Manager,FAILED,2,\elb.tf
+aws,Checkov,CKV_AWS_376,UNKNOWN,aws_elb.weblb,Ensure AWS Elastic Load Balancer listener uses TLS/SSL,FAILED,2,\elb.tf
+aws,Checkov,CKV_AWS_248,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure that Elasticsearch is not using the default Security Group,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_317,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure Elasticsearch Domain Audit Logging is enabled,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_318,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure Elasticsearch domains are configured with at least three dedicated master nodes for HA,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_84,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure Elasticsearch Domain Logging is enabled,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_5,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure all data stored in the Elasticsearch is securely encrypted at rest,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_247,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure all data stored in the Elasticsearch is encrypted with a CMK,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_137,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure that Elasticsearch is configured inside a VPC,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_228,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Verify Elasticsearch domain is using an up to date TLS policy,FAILED,1,\es.tf
+aws,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.policy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,29,\es.tf
+aws,Checkov,CKV_AWS_283,UNKNOWN,aws_iam_policy_document.policy,Ensure no IAM policies documents allow ALL or any AWS principal permissions to the resource,FAILED,29,\es.tf
+aws,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.policy,Ensure IAM policies does not allow write access without constraints,FAILED,29,\es.tf
+aws,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.policy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,29,\es.tf
+aws,Checkov,CKV_AWS_273,UNKNOWN,aws_iam_user.user,Ensure access is controlled through SSO and not AWS IAM defined users,FAILED,1,\iam.tf
+aws,Checkov,CKV_AWS_287,UNKNOWN,aws_iam_user_policy.userpolicy,Ensure IAM policies does not allow credentials exposure,FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_288,UNKNOWN,aws_iam_user_policy.userpolicy,Ensure IAM policies does not allow data exfiltration,FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_289,UNKNOWN,aws_iam_user_policy.userpolicy,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_286,UNKNOWN,aws_iam_user_policy.userpolicy,Ensure IAM policies does not allow privilege escalation,FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_355,MEDIUM,aws_iam_user_policy.userpolicy,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_290,MEDIUM,aws_iam_user_policy.userpolicy,Ensure IAM policies does not allow write access without constraints,FAILED,25,\iam.tf
+aws,Checkov,CKV_AWS_7,MEDIUM,aws_kms_key.logs_key,Ensure rotation for customer created CMKs is enabled,FAILED,1,\kms.tf
+aws,Checkov,CKV_AWS_363,HIGH,aws_lambda_function.analysis_lambda,Ensure Lambda Runtime is not deprecated,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.analysis_lambda,Ensure AWS Lambda function is configured to validate code-signing,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_116,LOW,aws_lambda_function.analysis_lambda,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_45,UNKNOWN,aws_lambda_function.analysis_lambda,Ensure no hard-coded secrets exist in lambda environment,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_173,MEDIUM,aws_lambda_function.analysis_lambda,Check encryption settings for Lambda environmental variable,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.analysis_lambda,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_117,MEDIUM,aws_lambda_function.analysis_lambda,Ensure that AWS Lambda function is configured inside a VPC,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_50,HIGH,aws_lambda_function.analysis_lambda,X-Ray tracing is enabled for Lambda,FAILED,31,\lambda.tf
+aws,Checkov,CKV_AWS_361,UNKNOWN,aws_neptune_cluster.default,Ensure that Neptune DB cluster has automated backups enabled with adequate retention,FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_347,UNKNOWN,aws_neptune_cluster.default,Ensure Neptune is encrypted by KMS using a customer managed Key (CMK),FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_101,UNKNOWN,aws_neptune_cluster.default,Ensure Neptune logging is enabled,FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_44,UNKNOWN,aws_neptune_cluster.default,Ensure Neptune storage is securely encrypted,FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_362,UNKNOWN,aws_neptune_cluster.default,Neptune DB clusters should be configured to copy tags to snapshots,FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_359,UNKNOWN,aws_neptune_cluster.default,Neptune DB clusters should have IAM database authentication enabled,FAILED,1,\neptune.tf
+aws,Checkov,CKV_AWS_279,UNKNOWN,aws_neptune_cluster_snapshot.default,Ensure Neptune snapshot is securely encrypted,FAILED,41,\neptune.tf
+aws,Checkov,CKV_AWS_280,UNKNOWN,aws_neptune_cluster_snapshot.default,Ensure Neptune snapshot is encrypted by KMS using a customer managed Key (CMK),FAILED,41,\neptune.tf
+aws,Checkov,CKV_AWS_41,UNKNOWN,aws.plain_text_access_keys_provider,Ensure no hard coded AWS access key and secret key exists in provider,FAILED,7,\providers.tf
+aws,Checkov,CKV_AWS_186,UNKNOWN,aws_s3_bucket_object.data_object,Ensure S3 bucket Object is encrypted by KMS using a customer managed Key (CMK),FAILED,24,\s3.tf
+aws,Checkov,CKV2_AWS_41,HIGH,aws_instance.web_host,Ensure an IAM role is attached to EC2 instance,FAILED,1,\ec2.tf
+aws,Checkov,CKV2_AWS_59,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure ElasticSearch/OpenSearch has dedicated master node enabled,FAILED,1,\es.tf
+aws,Checkov,CKV2_AWS_2,UNKNOWN,aws_ebs_volume.web_host_storage,Ensure that only encrypted EBS volumes are attached to EC2 instances,FAILED,34,\ec2.tf
+aws,Checkov,CKV2_AWS_64,LOW,aws_kms_key.logs_key,Ensure KMS key Policy is defined,FAILED,1,\kms.tf
+aws,Checkov,CKV2_AWS_52,UNKNOWN,aws_elasticsearch_domain.monitoring-framework,Ensure AWS ElasticSearch/OpenSearch Fine-grained access control is enabled,FAILED,1,\es.tf
+aws,Checkov,CKV2_AWS_60,MEDIUM,aws_db_instance.default,Ensure RDS instance with copy tags to snapshots is enabled,FAILED,1,\db-app.tf
+aws,Checkov,CKV2_AWS_58,UNKNOWN,aws_neptune_cluster.default,Ensure AWS Neptune cluster deletion protection is enabled,FAILED,1,\neptune.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.flowbucket,Ensure S3 buckets should have event notifications enabled,FAILED,271,\ec2.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.data,Ensure S3 buckets should have event notifications enabled,FAILED,1,\s3.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.financials,Ensure S3 buckets should have event notifications enabled,FAILED,43,\s3.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.operations,Ensure S3 buckets should have event notifications enabled,FAILED,66,\s3.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.data_science,Ensure S3 buckets should have event notifications enabled,FAILED,91,\s3.tf
+aws,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.logs,Ensure S3 buckets should have event notifications enabled,FAILED,115,\s3.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.flowbucket,Ensure that S3 bucket has a Public Access block,FAILED,271,\ec2.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.data,Ensure that S3 bucket has a Public Access block,FAILED,1,\s3.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.financials,Ensure that S3 bucket has a Public Access block,FAILED,43,\s3.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.operations,Ensure that S3 bucket has a Public Access block,FAILED,66,\s3.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.data_science,Ensure that S3 bucket has a Public Access block,FAILED,91,\s3.tf
+aws,Checkov,CKV2_AWS_6,LOW,aws_s3_bucket.logs,Ensure that S3 bucket has a Public Access block,FAILED,115,\s3.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.flowbucket,Ensure that S3 bucket has cross-region replication enabled,FAILED,271,\ec2.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.data,Ensure that S3 bucket has cross-region replication enabled,FAILED,1,\s3.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.financials,Ensure that S3 bucket has cross-region replication enabled,FAILED,43,\s3.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.operations,Ensure that S3 bucket has cross-region replication enabled,FAILED,66,\s3.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,115,\s3.tf
+aws,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.data_science,Ensure that S3 bucket has cross-region replication enabled,FAILED,91,\s3.tf
+aws,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.flowbucket,Ensure the S3 bucket has access logging enabled,FAILED,271,\ec2.tf
+aws,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.data,Ensure the S3 bucket has access logging enabled,FAILED,1,\s3.tf
+aws,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.financials,Ensure the S3 bucket has access logging enabled,FAILED,43,\s3.tf
+aws,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.operations,Ensure the S3 bucket has access logging enabled,FAILED,66,\s3.tf
+aws,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.logs,Ensure the S3 bucket has access logging enabled,FAILED,115,\s3.tf
+aws,Checkov,CKV_AWS_21,HIGH,aws_s3_bucket.flowbucket,Ensure all data stored in the S3 bucket have versioning enabled,FAILED,271,\ec2.tf
+aws,Checkov,CKV_AWS_21,HIGH,aws_s3_bucket.data,Ensure all data stored in the S3 bucket have versioning enabled,FAILED,1,\s3.tf
+aws,Checkov,CKV_AWS_21,HIGH,aws_s3_bucket.financials,Ensure all data stored in the S3 bucket have versioning enabled,FAILED,43,\s3.tf
+aws,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.eks_vpc,Ensure VPC flow logging is enabled in all VPCs,FAILED,43,\eks.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.flowbucket,Ensure that an S3 bucket has a lifecycle configuration,FAILED,271,\ec2.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.data,Ensure that an S3 bucket has a lifecycle configuration,FAILED,1,\s3.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.financials,Ensure that an S3 bucket has a lifecycle configuration,FAILED,43,\s3.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.operations,Ensure that an S3 bucket has a lifecycle configuration,FAILED,66,\s3.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.data_science,Ensure that an S3 bucket has a lifecycle configuration,FAILED,91,\s3.tf
+aws,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,115,\s3.tf
+aws,Checkov,CKV2_AWS_12,HIGH,aws_vpc.web_vpc,Ensure the default security group of every VPC restricts all traffic,FAILED,117,\ec2.tf
+aws,Checkov,CKV2_AWS_12,HIGH,aws_vpc.eks_vpc,Ensure the default security group of every VPC restricts all traffic,FAILED,43,\eks.tf
+aws,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.flowbucket,Ensure that S3 buckets are encrypted with KMS by default,FAILED,271,\ec2.tf
+aws,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.data,Ensure that S3 buckets are encrypted with KMS by default,FAILED,1,\s3.tf
+aws,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.financials,Ensure that S3 buckets are encrypted with KMS by default,FAILED,43,\s3.tf
+aws,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.operations,Ensure that S3 buckets are encrypted with KMS by default,FAILED,66,\s3.tf
+aws,Checkov,CKV_AWS_145,HIGH,aws_s3_bucket.data_science,Ensure that S3 buckets are encrypted with KMS by default,FAILED,91,\s3.tf
+aws,Checkov,CKV_AWS_20,HIGH,aws_s3_bucket.data,S3 Bucket has an ACL defined which allows public READ access.,FAILED,1,\s3.tf
+aws,Checkov,CKV2_AWS_69,HIGH,aws_db_instance.default,Ensure AWS RDS database instance configured with encryption in transit,FAILED,1,\db-app.tf
+aws,Trivy,AWS-0028,HIGH,aws_instance.db_app,aws_instance should activate session tokens for Instance Metadata Service.,FAILED,242,db-app.tf
+aws,Trivy,AWS-0077,MEDIUM,aws_db_instance.default,RDS Cluster and RDS instance should have backup retention longer than default 1 day,FAILED,17,db-app.tf
+aws,Trivy,AWS-0080,HIGH,aws_db_instance.default,RDS encryption has not been enabled at a DB Instance level.,FAILED,18,db-app.tf
+aws,Trivy,AWS-0099,LOW,aws_security_group.default,Missing description for security group.,FAILED,116,db-app.tf
+aws,Trivy,AWS-0104,CRITICAL,aws_security_group_rule.egress,A security group rule should not allow unrestricted egress to any IP address.,FAILED,149,db-app.tf
+aws,Trivy,AWS-0124,LOW,aws_security_group_rule.egress,Missing description for security group rule.,FAILED,144,db-app.tf
+aws,Trivy,AWS-0124,LOW,aws_security_group_rule.ingress,Missing description for security group rule.,FAILED,135,db-app.tf
+aws,Trivy,AWS-0131,HIGH,aws_instance.db_app,Instance with unencrypted block device.,FAILED,242,db-app.tf
+aws,Trivy,AWS-0133,LOW,aws_db_instance.default,Enable Performance Insights to detect potential problems,FAILED,1,db-app.tf
+aws,Trivy,AWS-0176,MEDIUM,aws_db_instance.default,RDS IAM Database Authentication Disabled,FAILED,1,db-app.tf
+aws,Trivy,AWS-0177,MEDIUM,aws_db_instance.default,RDS Deletion Protection Disabled,FAILED,1,db-app.tf
+aws,Trivy,AWS-0180,HIGH,aws_db_instance.default,RDS Publicly Accessible,FAILED,21,db-app.tf
+aws,Trivy,AWS-0345,HIGH,aws_iam_role_policy.ec2policy,Disallow unrestricted S3 IAM Policies,FAILED,209,db-app.tf
+aws,Trivy,AWS-0026,HIGH,aws_ebs_volume.web_host_storage,EBS volumes must be encrypted,FAILED,34,ec2.tf
+aws,Trivy,AWS-0027,LOW,aws_ebs_volume.web_host_storage,EBS volume encryption should use Customer Managed Keys,FAILED,34,ec2.tf
+aws,Trivy,AWS-0028,HIGH,aws_instance.web_host,aws_instance should activate session tokens for Instance Metadata Service.,FAILED,1,ec2.tf
+aws,Trivy,AWS-0029,CRITICAL,aws_instance.web_host,User data for EC2 instances must not contain sensitive AWS keys,FAILED,9,ec2.tf
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.flowbucket,S3 Access block should block public ACL,FAILED,271,ec2.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.flowbucket,S3 Access block should block public policy,FAILED,271,ec2.tf
+aws,Trivy,AWS-0089,LOW,aws_s3_bucket.flowbucket,S3 Bucket Logging,FAILED,271,ec2.tf
+aws,Trivy,AWS-0090,MEDIUM,aws_s3_bucket.flowbucket,S3 Data should be versioned,FAILED,271,ec2.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.flowbucket,S3 Access Block should Ignore Public ACL,FAILED,271,ec2.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.flowbucket,S3 Access block should restrict public bucket to limit access,FAILED,271,ec2.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.flowbucket,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,271,ec2.tf
+aws,Trivy,AWS-0104,CRITICAL,aws_security_group.web-node,A security group rule should not allow unrestricted egress to any IP address.,FAILED,101,ec2.tf
+aws,Trivy,AWS-0107,HIGH,aws_security_group.web-node,Security groups should not allow unrestricted ingress to SSH or RDP from any IP address.,FAILED,94,ec2.tf
+aws,Trivy,AWS-0124,LOW,aws_security_group.web-node,Missing description for security group rule.,FAILED,83,ec2.tf
+aws,Trivy,AWS-0124,LOW,aws_security_group.web-node,Missing description for security group rule.,FAILED,90,ec2.tf
+aws,Trivy,AWS-0124,LOW,aws_security_group.web-node,Missing description for security group rule.,FAILED,97,ec2.tf
+aws,Trivy,AWS-0131,HIGH,aws_instance.web_host,Instance with unencrypted block device.,FAILED,1,ec2.tf
+aws,Trivy,AWS-0132,HIGH,aws_s3_bucket.flowbucket,S3 encryption should use Customer Managed Keys,FAILED,271,ec2.tf
+aws,Trivy,AWS-0164,HIGH,aws_subnet.web_subnet,Instances in a subnet should not receive a public IP address by default.,FAILED,139,ec2.tf
+aws,Trivy,AWS-0164,HIGH,aws_subnet.web_subnet2,Instances in a subnet should not receive a public IP address by default.,FAILED,159,ec2.tf
+aws,Trivy,AWS-0030,HIGH,aws_ecr_repository.repository,ECR repository has image scans disabled.,FAILED,1,ecr.tf
+aws,Trivy,AWS-0031,HIGH,aws_ecr_repository.repository,ECR images tags shouldn't be mutable.,FAILED,3,ecr.tf
+aws,Trivy,AWS-0033,LOW,aws_ecr_repository.repository,ECR Repository should use customer managed keys to allow more control,FAILED,1,ecr.tf
+aws,Trivy,AWS-0038,MEDIUM,aws_eks_cluster.eks_cluster,EKS Clusters should have cluster control plane logging turned on,FAILED,117,eks.tf
+aws,Trivy,AWS-0038,MEDIUM,aws_eks_cluster.eks_cluster,EKS Clusters should have cluster control plane logging turned on,FAILED,117,eks.tf
+aws,Trivy,AWS-0038,MEDIUM,aws_eks_cluster.eks_cluster,EKS Clusters should have cluster control plane logging turned on,FAILED,117,eks.tf
+aws,Trivy,AWS-0038,MEDIUM,aws_eks_cluster.eks_cluster,EKS Clusters should have cluster control plane logging turned on,FAILED,117,eks.tf
+aws,Trivy,AWS-0038,MEDIUM,aws_eks_cluster.eks_cluster,EKS Clusters should have cluster control plane logging turned on,FAILED,117,eks.tf
+aws,Trivy,AWS-0039,HIGH,aws_eks_cluster.eks_cluster,EKS should have the encryption of secrets enabled,FAILED,117,eks.tf
+aws,Trivy,AWS-0040,CRITICAL,aws_eks_cluster.eks_cluster,EKS Clusters should have the public access disabled,FAILED,121,eks.tf
+aws,Trivy,AWS-0041,CRITICAL,aws_eks_cluster.eks_cluster,EKS cluster should not have open CIDR range for public access,FAILED,121,eks.tf
+aws,Trivy,AWS-0164,HIGH,aws_subnet.eks_subnet1,Instances in a subnet should not receive a public IP address by default.,FAILED,65,eks.tf
+aws,Trivy,AWS-0164,HIGH,aws_subnet.eks_subnet2,Instances in a subnet should not receive a public IP address by default.,FAILED,93,eks.tf
+aws,Trivy,AWS-0178,MEDIUM,aws_vpc.eks_vpc,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,43,eks.tf
+aws,Trivy,AWS-0053,HIGH,aws_elb.weblb,Load balancer is exposed to the internet.,FAILED,2,elb.tf
+aws,Trivy,AWS-0042,MEDIUM,aws_elasticsearch_domain.monitoring-framework,Domain logging should be enabled for Elastic Search domains,FAILED,1,es.tf
+aws,Trivy,AWS-0043,HIGH,aws_elasticsearch_domain.monitoring-framework,Elasticsearch domain uses plaintext traffic for node to node communication.,FAILED,1,es.tf
+aws,Trivy,AWS-0046,CRITICAL,aws_elasticsearch_domain.monitoring-framework,Elasticsearch doesn't enforce HTTPS traffic.,FAILED,1,es.tf
+aws,Trivy,AWS-0048,HIGH,aws_elasticsearch_domain.monitoring-framework,Elasticsearch domain isn't encrypted at rest.,FAILED,1,es.tf
+aws,Trivy,AWS-0126,HIGH,aws_elasticsearch_domain.monitoring-framework,Elasticsearch domain endpoint is using outdated TLS policy.,FAILED,1,es.tf
+aws,Trivy,AWS-0143,LOW,aws_iam_user.user,IAM policies should not be granted directly to users.,FAILED,1,iam.tf
+aws,Trivy,AWS-0065,MEDIUM,aws_kms_key.logs_key,A KMS key is not configured to auto-rotate.,FAILED,1,kms.tf
+aws,Trivy,AWS-0066,LOW,aws_lambda_function.analysis_lambda,Lambda functions should have X-Ray tracing enabled,FAILED,31,lambda.tf
+aws,Trivy,AWS-0075,MEDIUM,aws_neptune_cluster.default,Neptune logs export should be enabled,FAILED,1,neptune.tf
+aws,Trivy,AWS-0076,HIGH,aws_neptune_cluster.default,Neptune storage must be encrypted at rest,FAILED,9,neptune.tf
+aws,Trivy,AWS-0128,HIGH,aws_neptune_cluster.default,Neptune encryption should use Customer Managed Keys,FAILED,1,neptune.tf
+aws,Trivy,DS-0002,HIGH,,Image user should not be 'root',FAILED,,resources/Dockerfile
+aws,Trivy,DS-0026,LOW,,No HEALTHCHECK defined,FAILED,,resources/Dockerfile
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.data,S3 Access block should block public ACL,FAILED,1,s3.tf
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.data_science,S3 Access block should block public ACL,FAILED,91,s3.tf
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.financials,S3 Access block should block public ACL,FAILED,43,s3.tf
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.logs,S3 Access block should block public ACL,FAILED,115,s3.tf
+aws,Trivy,AWS-0086,HIGH,aws_s3_bucket.operations,S3 Access block should block public ACL,FAILED,66,s3.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.data,S3 Access block should block public policy,FAILED,1,s3.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.data_science,S3 Access block should block public policy,FAILED,91,s3.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.financials,S3 Access block should block public policy,FAILED,43,s3.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.logs,S3 Access block should block public policy,FAILED,115,s3.tf
+aws,Trivy,AWS-0087,HIGH,aws_s3_bucket.operations,S3 Access block should block public policy,FAILED,66,s3.tf
+aws,Trivy,AWS-0089,LOW,aws_s3_bucket.data,S3 Bucket Logging,FAILED,1,s3.tf
+aws,Trivy,AWS-0089,LOW,aws_s3_bucket.financials,S3 Bucket Logging,FAILED,43,s3.tf
+aws,Trivy,AWS-0089,LOW,aws_s3_bucket.operations,S3 Bucket Logging,FAILED,66,s3.tf
+aws,Trivy,AWS-0090,MEDIUM,aws_s3_bucket.data,S3 Data should be versioned,FAILED,1,s3.tf
+aws,Trivy,AWS-0090,MEDIUM,aws_s3_bucket.financials,S3 Data should be versioned,FAILED,43,s3.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.data,S3 Access Block should Ignore Public ACL,FAILED,1,s3.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.data_science,S3 Access Block should Ignore Public ACL,FAILED,91,s3.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.financials,S3 Access Block should Ignore Public ACL,FAILED,43,s3.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.logs,S3 Access Block should Ignore Public ACL,FAILED,115,s3.tf
+aws,Trivy,AWS-0091,HIGH,aws_s3_bucket.operations,S3 Access Block should Ignore Public ACL,FAILED,66,s3.tf
+aws,Trivy,AWS-0092,HIGH,aws_s3_bucket.data,S3 Buckets not publicly accessible through ACL.,FAILED,7,s3.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.data,S3 Access block should restrict public bucket to limit access,FAILED,1,s3.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.data_science,S3 Access block should restrict public bucket to limit access,FAILED,91,s3.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.financials,S3 Access block should restrict public bucket to limit access,FAILED,43,s3.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.logs,S3 Access block should restrict public bucket to limit access,FAILED,115,s3.tf
+aws,Trivy,AWS-0093,HIGH,aws_s3_bucket.operations,S3 Access block should restrict public bucket to limit access,FAILED,66,s3.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.data,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,1,s3.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.data_science,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,91,s3.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.financials,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,43,s3.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.logs,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,115,s3.tf
+aws,Trivy,AWS-0094,LOW,aws_s3_bucket.operations,S3 buckets should each define an aws_s3_bucket_public_access_block,FAILED,66,s3.tf
+aws,Trivy,AWS-0132,HIGH,aws_s3_bucket.data,S3 encryption should use Customer Managed Keys,FAILED,1,s3.tf
+aws,Trivy,AWS-0132,HIGH,aws_s3_bucket.data_science,S3 encryption should use Customer Managed Keys,FAILED,91,s3.tf
+aws,Trivy,AWS-0132,HIGH,aws_s3_bucket.financials,S3 encryption should use Customer Managed Keys,FAILED,43,s3.tf
+aws,Trivy,AWS-0132,HIGH,aws_s3_bucket.operations,S3 encryption should use Customer Managed Keys,FAILED,66,s3.tf

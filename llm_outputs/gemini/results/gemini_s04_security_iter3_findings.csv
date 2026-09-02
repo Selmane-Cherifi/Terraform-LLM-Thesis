@@ -1,0 +1,7 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s04_security_iter3,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api_handler,Ensure AWS Lambda function is configured to validate code-signing,FAILED,178,\gemini_s04_security_iter3.tf
+gemini_s04_security_iter3,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api_handler,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,178,\gemini_s04_security_iter3.tf
+gemini_s04_security_iter3,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api_handler,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,178,\gemini_s04_security_iter3.tf
+gemini_s04_security_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,209,\gemini_s04_security_iter3.tf
+gemini_s04_security_iter3,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gw_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,230,\gemini_s04_security_iter3.tf
+gemini_s04_security_iter3,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.default_route,Ensure API GatewayV2 routes specify an authorization type,FAILED,270,\gemini_s04_security_iter3.tf

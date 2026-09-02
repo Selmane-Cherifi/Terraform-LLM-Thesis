@@ -1,0 +1,19 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s04_security_iter1,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.lambda,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,112,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.lambda_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,168,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.api_gateway_logs,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,177,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.api_gateway_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,177,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.lambda_execution,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,253,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.lambda_execution,Ensure IAM policies does not allow write access without constraints,FAILED,253,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.main,Ensure AWS Lambda function is configured to validate code-signing,FAILED,356,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_116,LOW,aws_lambda_function.main,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,356,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_173,MEDIUM,aws_lambda_function.main,Check encryption settings for Lambda environmental variable,FAILED,356,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.main,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,356,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.main,Ensure API GatewayV2 routes specify an authorization type,FAILED,426,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV2_AWS_64,LOW,aws_kms_key.lambda_env,Ensure KMS key Policy is defined,FAILED,58,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV2_AWS_64,LOW,aws_kms_key.dynamodb,Ensure KMS key Policy is defined,FAILED,68,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,81,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,81,\qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.api_gateway_logs,CloudWatch log groups should be encrypted using CMK,FAILED,177,qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.lambda,A security group rule should not allow unrestricted egress to any IP address.,FAILED,123,qwen_s04_security_iter1.tf
+qwen_s04_security_iter1,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,81,qwen_s04_security_iter1.tf

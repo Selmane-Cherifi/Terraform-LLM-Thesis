@@ -1,0 +1,4 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s05_security_iter3,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.main,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,167,\qwen_s05_security_iter3.tf
+qwen_s05_security_iter3,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.main,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,167,\qwen_s05_security_iter3.tf
+qwen_s05_security_iter3,Checkov,CKV2_AWS_64,LOW,aws_kms_key.rds_kms_key,Ensure KMS key Policy is defined,FAILED,81,\qwen_s05_security_iter3.tf

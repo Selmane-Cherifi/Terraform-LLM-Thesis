@@ -1,0 +1,23 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s01_security_iter3,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.vpc_flow_logs,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,295,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.vpc_flow_logs,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,313,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.vpc_flow_logs,Ensure IAM policies does not allow write access without constraints,FAILED,313,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_260,HIGH,aws_vpc_security_group_ingress_rule.alb_http_redirect,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,467,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.alb_logs,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,606,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.this,Ensure RDS database has IAM authentication enabled,FAILED,972,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin_full_access,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,1090,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_288,UNKNOWN,aws_iam_policy.developer,Ensure IAM policies does not allow data exfiltration,FAILED,1101,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_355,MEDIUM,aws_iam_policy.developer,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,1101,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_290,MEDIUM,aws_iam_policy.developer,Ensure IAM policies does not allow write access without constraints,FAILED,1101,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_355,MEDIUM,aws_iam_policy.billing,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,1236,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV2_AWS_28,HIGH,aws_lb.this,Ensure public facing ALB are protected by WAF,FAILED,693,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,564,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.alb_logs,Ensure the S3 bucket has access logging enabled,FAILED,564,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,564,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Checkov,CKV2_AWS_12,HIGH,aws_vpc.this,Ensure the default security group of every VPC restricts all traffic,FAILED,286,\claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.vpc_flow_logs,CloudWatch log groups should be encrypted using CMK,FAILED,295,claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0053,HIGH,aws_lb.this,Load balancer is exposed to the internet.,FAILED,695,claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0089,LOW,aws_s3_bucket.alb_logs,S3 Bucket Logging,FAILED,564,claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0104,CRITICAL,aws_vpc_security_group_egress_rule.app_https_out,A security group rule should not allow unrestricted egress to any IP address.,FAILED,517,claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0123,MEDIUM,aws_iam_group.readonly,IAM groups should have MFA enforcement activated.,FAILED,1186,claude_s01_security_iter3.tf
+claude_s01_security_iter3,Trivy,AWS-0176,MEDIUM,aws_db_instance.this,RDS IAM Database Authentication Disabled,FAILED,972,claude_s01_security_iter3.tf

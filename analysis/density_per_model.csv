@@ -1,0 +1,6 @@
+model,raw_corpus_sum,dedup_corpus_sum,per_config(raw),per_config(dedup),per_resource(dedup),per_100LOC(dedup)
+chatgpt,310,230,17.2,12.8,1.08,6.53
+claude,308,228,17.1,12.7,0.71,4.04
+gemini,389,290,21.6,16.1,1.4,12.07
+deepseek,378,290,21.0,16.1,1.16,7.41
+qwen,327,248,18.2,13.8,1.23,8.89

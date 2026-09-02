@@ -1,0 +1,9 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s02_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[0],Ensure VPC subnets do not assign public IP by default,FAILED,118,\claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[1],Ensure VPC subnets do not assign public IP by default,FAILED,118,\claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[2],Ensure VPC subnets do not assign public IP by default,FAILED,118,\claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.this,Ensure VPC flow logging is enabled in all VPCs,FAILED,98,\claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public[0],Instances in a subnet should not receive a public IP address by default.,FAILED,124,claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public[1],Instances in a subnet should not receive a public IP address by default.,FAILED,124,claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Trivy,AWS-0164,HIGH,aws_subnet.public[2],Instances in a subnet should not receive a public IP address by default.,FAILED,124,claude_s02_vibe_iter3.tf
+claude_s02_vibe_iter3,Trivy,AWS-0178,MEDIUM,aws_vpc.this,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,98,claude_s02_vibe_iter3.tf

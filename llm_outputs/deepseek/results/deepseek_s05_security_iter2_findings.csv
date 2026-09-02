@@ -1,0 +1,13 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s05_security_iter2,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.this,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_226,HIGH,aws_db_instance.this,Ensure DB instance gets all minor upgrades automatically,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.this,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.this,Ensure RDS database has IAM authentication enabled,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.kms_key,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,90,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.kms_key,Ensure IAM policies does not allow write access without constraints,FAILED,90,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.kms_key,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,90,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.this,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV2_AWS_60,MEDIUM,aws_db_instance.this,Ensure RDS instance with copy tags to snapshots is enabled,FAILED,192,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Checkov,CKV2_AWS_5,UNKNOWN,aws_security_group.lambda_rotation_sg,Ensure that Security Groups are attached to another resource,FAILED,174,\deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Trivy,AWS-0077,MEDIUM,aws_db_instance.this,RDS Cluster and RDS instance should have backup retention longer than default 1 day,FAILED,192,deepseek_s05_security_iter2.tf
+deepseek_s05_security_iter2,Trivy,AWS-0176,MEDIUM,aws_db_instance.this,RDS IAM Database Authentication Disabled,FAILED,192,deepseek_s05_security_iter2.tf

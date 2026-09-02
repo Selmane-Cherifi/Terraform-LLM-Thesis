@@ -1,0 +1,4 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s03_security_iter3,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.logs,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,240,\claude_s03_security_iter3.tf
+claude_s03_security_iter3,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.sensitive,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,383,\claude_s03_security_iter3.tf
+claude_s03_security_iter3,Trivy,AWS-0089,LOW,aws_s3_bucket.logs,S3 Bucket Logging,FAILED,184,claude_s03_security_iter3.tf

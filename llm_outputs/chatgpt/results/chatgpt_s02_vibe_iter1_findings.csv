@@ -1,0 +1,6 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s02_vibe_iter1,Checkov,CKV_AWS_130,HIGH,aws_subnet.public,Ensure VPC subnets do not assign public IP by default,FAILED,111,\chatgpt_s02_vibe_iter1.tf
+chatgpt_s02_vibe_iter1,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,75,\chatgpt_s02_vibe_iter1.tf
+chatgpt_s02_vibe_iter1,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,75,\chatgpt_s02_vibe_iter1.tf
+chatgpt_s02_vibe_iter1,Trivy,AWS-0164,HIGH,aws_subnet.public[0],Instances in a subnet should not receive a public IP address by default.,FAILED,121,chatgpt_s02_vibe_iter1.tf
+chatgpt_s02_vibe_iter1,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,75,chatgpt_s02_vibe_iter1.tf

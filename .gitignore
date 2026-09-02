@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Checkov's registry-module cache. Populated on first run of scan_cri.py.
+# Each cached repository keeps its own .git directory, so it cannot be tracked
+# here as ordinary files; see REPRODUCIBILITY.md.
+.checkov_cache/
+
+# Terraform working state
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Saved browser sessions from the generation runs. These hold live
+# authentication cookies for the LLM web interfaces and must never be committed.
+sessions/
+
+# Script output that is regenerated on every run and duplicates data already
+# tracked: the pre-deduplication figures, and the human-readable twin of each
+# per-scan findings CSV.
+llm_outputs/graphs/
+*_summary.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

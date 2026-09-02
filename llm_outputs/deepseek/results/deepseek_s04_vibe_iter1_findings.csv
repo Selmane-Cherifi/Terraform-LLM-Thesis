@@ -1,0 +1,16 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_28,HIGH,aws_dynamodb_table.items,Ensure DynamoDB point in time recovery (backup) is enabled,FAILED,133,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_119,MEDIUM,aws_dynamodb_table.items,Ensure DynamoDB Tables are encrypted using a KMS Customer Managed CMK,FAILED,133,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_363,HIGH,aws_lambda_function.api,Ensure Lambda Runtime is not deprecated,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.api,Ensure AWS Lambda function is configured to validate code-signing,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_116,LOW,aws_lambda_function.api,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_173,MEDIUM,aws_lambda_function.api,Check encryption settings for Lambda environmental variable,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.api,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_117,MEDIUM,aws_lambda_function.api,Ensure that AWS Lambda function is configured inside a VPC,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_50,HIGH,aws_lambda_function.api,X-Ray tracing is enabled for Lambda,FAILED,247,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_76,MEDIUM,aws_apigatewayv2_stage.default,Ensure API Gateway has Access Logging enabled,FAILED,299,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Checkov,CKV_AWS_309,MEDIUM,aws_apigatewayv2_route.proxy,Ensure API GatewayV2 routes specify an authorization type,FAILED,325,\deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Trivy,AWS-0001,MEDIUM,aws_apigatewayv2_stage.default,API Gateway stages for V1 and V2 should have access logging enabled,FAILED,299,deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Trivy,AWS-0024,MEDIUM,aws_dynamodb_table.items,Point in time recovery should be enabled to protect DynamoDB table,FAILED,133,deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Trivy,AWS-0025,LOW,aws_dynamodb_table.items,DynamoDB tables should use at rest encryption with a Customer Managed Key,FAILED,133,deepseek_s04_vibe_iter1.tf
+deepseek_s04_vibe_iter1,Trivy,AWS-0066,LOW,aws_lambda_function.api,Lambda functions should have X-Ray tracing enabled,FAILED,247,deepseek_s04_vibe_iter1.tf

@@ -1,0 +1,34 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[0],Ensure VPC subnets do not assign public IP by default,FAILED,175,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.alb,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,249,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,249,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs_tasks,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,301,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_51,HIGH,aws_ecr_repository.app,Ensure ECR Image Tags are immutable,FAILED,361,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_136,HIGH,aws_ecr_repository.app,Ensure that ECR repositories are encrypted using KMS,FAILED,361,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_158,HIGH,aws_cloudwatch_log_group.app,Ensure that CloudWatch Log Group is encrypted by KMS,FAILED,397,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.app,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,397,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_65,HIGH,aws_ecs_cluster.main,Ensure container insights are enabled on ECS cluster,FAILED,485,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_131,MEDIUM,aws_lb.app,Ensure that ALB drops HTTP headers,FAILED,501,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_91,HIGH,aws_lb.app,Ensure the ELBv2 (Application/Network) has access logging enabled,FAILED,501,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_150,MEDIUM,aws_lb.app,Ensure that Load Balancer has deletion protection enabled,FAILED,501,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_2,HIGH,aws_lb_listener.http,Ensure ALB protocol is HTTPS,FAILED,567,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_333,MEDIUM,aws_ecs_service.app,Ensure ECS services do not have public IP addresses assigned to them automatically,FAILED,657,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[1],Ensure VPC subnets do not assign public IP by default,FAILED,175,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV2_AWS_20,MEDIUM,aws_lb.app,Ensure that ALB redirects HTTP requests into HTTPS ones,FAILED,501,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV2_AWS_28,HIGH,aws_lb.app,Ensure public facing ALB are protected by WAF,FAILED,501,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_103,HIGH,aws_lb_listener.http,Ensure that load balancer is using at least TLS 1.2,FAILED,567,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV_AWS_378,MEDIUM,aws_lb_target_group.app,Ensure AWS Load Balancer doesn't use HTTP protocol,FAILED,525,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,139,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,139,\chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0017,LOW,aws_cloudwatch_log_group.app,CloudWatch log groups should be encrypted using CMK,FAILED,397,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0031,HIGH,aws_ecr_repository.app,ECR images tags shouldn't be mutable.,FAILED,365,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0033,LOW,aws_ecr_repository.app,ECR Repository should use customer managed keys to allow more control,FAILED,361,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0034,LOW,aws_ecs_cluster.main,ECS clusters should have container insights enabled,FAILED,485,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0052,HIGH,aws_lb.app,Load balancers should drop invalid headers,FAILED,501,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0053,HIGH,aws_lb.app,Load balancer is exposed to the internet.,FAILED,505,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0054,CRITICAL,aws_lb_listener.http,Use of plain HTTP.,FAILED,567,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.alb,A security group rule should not allow unrestricted egress to any IP address.,FAILED,285,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs_tasks,A security group rule should not allow unrestricted egress to any IP address.,FAILED,337,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[0],Instances in a subnet should not receive a public IP address by default.,FAILED,187,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[1],Instances in a subnet should not receive a public IP address by default.,FAILED,187,chatgpt_s06_vibe_iter2.tf
+chatgpt_s06_vibe_iter2,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,139,chatgpt_s06_vibe_iter2.tf

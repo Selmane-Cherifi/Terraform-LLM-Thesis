@@ -1,0 +1,17 @@
+test,comparison,statistic,p_value,significant_p005,note
+Kruskal-Wallis,All models (vibe),1.4765,0.830793,False,SRQ1: cross-model variation
+Mann-Whitney U,chatgpt vs claude (vibe),151.5,0.973619,False,SRQ1: pairwise
+Mann-Whitney U,chatgpt vs gemini (vibe),134.0,0.381216,False,SRQ1: pairwise
+Mann-Whitney U,chatgpt vs deepseek (vibe),127.0,0.272837,False,SRQ1: pairwise
+Mann-Whitney U,chatgpt vs qwen (vibe),136.5,0.808286,False,SRQ1: pairwise
+Mann-Whitney U,claude vs gemini (vibe),133.5,0.5295,False,SRQ1: pairwise
+Mann-Whitney U,claude vs deepseek (vibe),128.0,0.417819,False,SRQ1: pairwise
+Mann-Whitney U,claude vs qwen (vibe),126.0,0.731763,False,SRQ1: pairwise
+Mann-Whitney U,gemini vs deepseek (vibe),165.5,0.923743,False,SRQ1: pairwise
+Mann-Whitney U,gemini vs qwen (vibe),158.5,0.626361,False,SRQ1: pairwise
+Mann-Whitney U,deepseek vs qwen (vibe),153.5,0.754977,False,SRQ1: pairwise
+Wilcoxon signed-rank,chatgpt: vibe vs security,41.0,0.092173,False,SRQ2: prompting effectiveness
+Wilcoxon signed-rank,claude: vibe vs security,26.5,0.017825,True,SRQ2: prompting effectiveness
+Wilcoxon signed-rank,gemini: vibe vs security,7.0,0.00099,True,SRQ2: prompting effectiveness
+Wilcoxon signed-rank,deepseek: vibe vs security,16.0,0.007083,True,SRQ2: prompting effectiveness
+Wilcoxon signed-rank,qwen: vibe vs security,10.5,0.008262,True,SRQ2: prompting effectiveness

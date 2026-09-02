@@ -1,0 +1,3 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s05_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.rds,Ensure KMS key Policy is defined,FAILED,67,\gemini_s05_security_iter2.tf
+gemini_s05_security_iter2,Checkov,CKV2_AWS_64,LOW,aws_kms_key.secrets,Ensure KMS key Policy is defined,FAILED,78,\gemini_s05_security_iter2.tf

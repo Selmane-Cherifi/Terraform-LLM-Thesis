@@ -1,0 +1,9 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.postgres,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,266,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.db_kms,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,104,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.db_kms,Ensure IAM policies does not allow write access without constraints,FAILED,104,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.db_kms,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,104,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_109,UNKNOWN,aws_iam_policy_document.secret_kms,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,153,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_111,UNKNOWN,aws_iam_policy_document.secret_kms,Ensure IAM policies does not allow write access without constraints,FAILED,153,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV_AWS_356,UNKNOWN,aws_iam_policy_document.secret_kms,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,153,\chatgpt_s05_security_iter3.tf
+chatgpt_s05_security_iter3,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,266,\chatgpt_s05_security_iter3.tf

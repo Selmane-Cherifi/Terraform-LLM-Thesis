@@ -1,0 +1,6 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+qwen_s05_security_iter2,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.postgres,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,159,\qwen_s05_security_iter2.tf
+qwen_s05_security_iter2,Checkov,CKV_AWS_226,HIGH,aws_db_instance.postgres,Ensure DB instance gets all minor upgrades automatically,FAILED,159,\qwen_s05_security_iter2.tf
+qwen_s05_security_iter2,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.postgres,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,159,\qwen_s05_security_iter2.tf
+qwen_s05_security_iter2,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,159,\qwen_s05_security_iter2.tf
+qwen_s05_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.db_sg,A security group rule should not allow unrestricted egress to any IP address.,FAILED,148,qwen_s05_security_iter2.tf

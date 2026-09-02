@@ -1,0 +1,12 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s05_security_iter3,Checkov,CKV_AWS_149,HIGH,aws_secretsmanager_secret.rds_master,Ensure that Secrets Manager secret is encrypted using KMS CMK,FAILED,138,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.rotation,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,196,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_363,HIGH,aws_lambda_function.rotation,Ensure Lambda Runtime is not deprecated,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_272,HIGH,aws_lambda_function.rotation,Ensure AWS Lambda function is configured to validate code-signing,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_116,LOW,aws_lambda_function.rotation,Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ),FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_173,MEDIUM,aws_lambda_function.rotation,Check encryption settings for Lambda environmental variable,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_115,CRITICAL,aws_lambda_function.rotation,Ensure that AWS Lambda function is configured for function-level concurrent execution limit,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_117,MEDIUM,aws_lambda_function.rotation,Ensure that AWS Lambda function is configured inside a VPC,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_50,HIGH,aws_lambda_function.rotation,X-Ray tracing is enabled for Lambda,FAILED,242,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.db_sg,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,279,\deepseek_s05_security_iter3.tf
+deepseek_s05_security_iter3,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,312,\deepseek_s05_security_iter3.tf

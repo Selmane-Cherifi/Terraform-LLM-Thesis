@@ -1,0 +1,27 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+gemini_s01_security_iter1,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.flow_logs,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,112,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.flow_logs,Ensure IAM policies does not allow write access without constraints,FAILED,112,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,216,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.app,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,246,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_150,MEDIUM,aws_lb.app,Ensure that Load Balancer has deletion protection enabled,FAILED,371,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_129,MEDIUM,aws_db_instance.postgres,Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled,FAILED,502,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.postgres,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,502,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin_access,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,580,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_28,HIGH,aws_lb.app,Ensure public facing ALB are protected by WAF,FAILED,371,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_30,MEDIUM,aws_db_instance.postgres,Ensure Postgres RDS as aws_db_instance has Query Logging enabled,FAILED,502,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.s3_access_logs,Ensure S3 buckets should have event notifications enabled,FAILED,289,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,313,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.s3_access_logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,289,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.alb_logs,Ensure that an S3 bucket has a lifecycle configuration,FAILED,313,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.s3_access_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,289,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,313,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV_AWS_21,HIGH,aws_s3_bucket.s3_access_logs,Ensure all data stored in the S3 bucket have versioning enabled,FAILED,289,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,80,\gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0053,HIGH,aws_lb.app,Load balancer is exposed to the internet.,FAILED,373,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0089,LOW,aws_s3_bucket.s3_access_logs,S3 Bucket Logging,FAILED,289,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0090,MEDIUM,aws_s3_bucket.s3_access_logs,S3 Data should be versioned,FAILED,289,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0104,CRITICAL,aws_security_group.app,A security group rule should not allow unrestricted egress to any IP address.,FAILED,264,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0123,MEDIUM,aws_iam_group.admin,IAM groups should have MFA enforcement activated.,FAILED,574,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0123,MEDIUM,aws_iam_group.billing,IAM groups should have MFA enforcement activated.,FAILED,577,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0123,MEDIUM,aws_iam_group.developer,IAM groups should have MFA enforcement activated.,FAILED,575,gemini_s01_security_iter1.tf
+gemini_s01_security_iter1,Trivy,AWS-0123,MEDIUM,aws_iam_group.readonly,IAM groups should have MFA enforcement activated.,FAILED,576,gemini_s01_security_iter1.tf

@@ -1,0 +1,31 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+claude_s01_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.vpc_flow_logs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,204,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_355,MEDIUM,aws_iam_role_policy.flow_logs,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,227,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_290,MEDIUM,aws_iam_role_policy.flow_logs,Ensure IAM policies does not allow write access without constraints,FAILED,227,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_260,HIGH,aws_security_group.alb,Ensure no security groups allow ingress from 0.0.0.0:0 to port 80,FAILED,376,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_300,LOW,aws_s3_bucket_lifecycle_configuration.alb_logs,Ensure S3 lifecycle configuration sets period for aborting failed uploads,FAILED,527,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_118,MEDIUM,aws_db_instance.main,Ensure that enhanced monitoring is enabled for Amazon RDS instances,FAILED,822,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_161,MEDIUM,aws_db_instance.main,Ensure RDS database has IAM authentication enabled,FAILED,822,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_274,UNKNOWN,aws_iam_group_policy_attachment.admin_full_access,"Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",FAILED,922,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_287,UNKNOWN,aws_iam_policy.developer,Ensure IAM policies does not allow credentials exposure,FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_288,UNKNOWN,aws_iam_policy.developer,Ensure IAM policies does not allow data exfiltration,FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_289,UNKNOWN,aws_iam_policy.developer,Ensure IAM policies does not allow permissions management / resource exposure without constraints,FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_286,UNKNOWN,aws_iam_policy.developer,Ensure IAM policies does not allow privilege escalation,FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_355,MEDIUM,aws_iam_policy.developer,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_290,MEDIUM,aws_iam_policy.developer,Ensure IAM policies does not allow write access without constraints,FAILED,934,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_355,MEDIUM,aws_iam_policy.billing,"Ensure no IAM policies documents allow ""*"" as a statement's resource for restrictable actions",FAILED,1069,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_252,UNKNOWN,aws_cloudtrail.main,Ensure CloudTrail defines an SNS Topic,FAILED,1243,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV2_AWS_28,HIGH,aws_lb.main,Ensure public facing ALB are protected by WAF,FAILED,581,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.alb_logs,Ensure S3 buckets should have event notifications enabled,FAILED,491,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV2_AWS_62,LOW,aws_s3_bucket.cloudtrail,Ensure S3 buckets should have event notifications enabled,FAILED,1127,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV2_AWS_61,MEDIUM,aws_s3_bucket.cloudtrail,Ensure that an S3 bucket has a lifecycle configuration,FAILED,1127,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.alb_logs,Ensure the S3 bucket has access logging enabled,FAILED,491,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_18,MEDIUM,aws_s3_bucket.cloudtrail,Ensure the S3 bucket has access logging enabled,FAILED,1127,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.alb_logs,Ensure that S3 bucket has cross-region replication enabled,FAILED,491,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV_AWS_144,MEDIUM,aws_s3_bucket.cloudtrail,Ensure that S3 bucket has cross-region replication enabled,FAILED,1127,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,186,\claude_s01_security_iter2.tf
+claude_s01_security_iter2,Trivy,AWS-0053,HIGH,aws_lb.main,Load balancer is exposed to the internet.,FAILED,583,claude_s01_security_iter2.tf
+claude_s01_security_iter2,Trivy,AWS-0089,LOW,aws_s3_bucket.alb_logs,S3 Bucket Logging,FAILED,491,claude_s01_security_iter2.tf
+claude_s01_security_iter2,Trivy,AWS-0089,LOW,aws_s3_bucket.cloudtrail,S3 Bucket Logging,FAILED,1127,claude_s01_security_iter2.tf
+claude_s01_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.app,A security group rule should not allow unrestricted egress to any IP address.,FAILED,435,claude_s01_security_iter2.tf
+claude_s01_security_iter2,Trivy,AWS-0176,MEDIUM,aws_db_instance.main,RDS IAM Database Authentication Disabled,FAILED,822,claude_s01_security_iter2.tf

@@ -1,0 +1,12 @@
+llm_label,tool,check_id,severity,resource,description,status,line_start,file_path
+deepseek_s06_security_iter2,Checkov,CKV_AWS_338,HIGH,aws_cloudwatch_log_group.ecs,Ensure CloudWatch log groups retains logs for at least 1 year,FAILED,213,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV_AWS_224,UNKNOWN,aws_ecs_cluster.main,Ensure ECS Cluster logging is enabled and client to container communication uses CMK,FAILED,373,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV_AWS_382,MEDIUM,aws_security_group.ecs_tasks,Ensure no security groups allow egress from 0.0.0.0:0 to port -1,FAILED,502,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[0],Ensure VPC subnets do not assign public IP by default,FAILED,557,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV_AWS_130,HIGH,aws_subnet.public[1],Ensure VPC subnets do not assign public IP by default,FAILED,557,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV2_AWS_11,MEDIUM,aws_vpc.main,Ensure VPC flow logging is enabled in all VPCs,FAILED,533,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Checkov,CKV2_AWS_12,HIGH,aws_vpc.main,Ensure the default security group of every VPC restricts all traffic,FAILED,533,\deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Trivy,AWS-0104,CRITICAL,aws_security_group.ecs_tasks,A security group rule should not allow unrestricted egress to any IP address.,FAILED,521,deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[0],Instances in a subnet should not receive a public IP address by default.,FAILED,564,deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Trivy,AWS-0164,HIGH,aws_subnet.public[1],Instances in a subnet should not receive a public IP address by default.,FAILED,564,deepseek_s06_security_iter2.tf
+deepseek_s06_security_iter2,Trivy,AWS-0178,MEDIUM,aws_vpc.main,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.",FAILED,533,deepseek_s06_security_iter2.tf
